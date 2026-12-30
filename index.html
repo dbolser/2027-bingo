@@ -8,8 +8,6 @@
 <meta property="og:title" content="2027 Bingo">
 <meta property="og:description" content="Your own shuffled card, with live headlines for each square.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'><circle cx='5' cy='5' r='4.5' fill='%23d6246e'/></svg>">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kreon:wght@600&family=Varela+Round&display=swap">
 <link rel="stylesheet" href="style.css">
 <script type="module" src="app.js"></script>
 </head>
@@ -25,7 +23,7 @@
   </section>
   <section class="news" aria-labelledby="news-title">
     <div class="news-head">
-      <h2 id="news-title">In the news</h2>
+      <h2 id="news-title" tabindex="-1">In the news</h2>
       <button id="all" type="button" hidden>Show all</button>
     </div>
     <p id="news-note" class="note" role="status">Fetching headlines…</p>

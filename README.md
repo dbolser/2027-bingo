@@ -15,3 +15,5 @@ python3 -m http.server   # run it locally
 node --test              # test it
 node build-news.mjs      # refresh the headlines
 ```
+
+Fonts: Kreon and Varela Round, both under the SIL Open Font License.

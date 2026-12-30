@@ -1,3 +1,5 @@
+@font-face { font-family: Kreon; font-weight: 600; font-display: swap; src: url(fonts/kreon-600.woff2) format("woff2"); }
+@font-face { font-family: "Varela Round"; font-display: swap; src: url(fonts/varela-round.woff2) format("woff2"); }
 :root {
   --pink: #ff9acb; --pale: #ffe6f1; --mid: #ffc4e0; --hot: #c2185b;
   --ink: #4a3a42; --soft: #75606a; --line: #d9ccd2; --paper: #fff;
@@ -11,6 +13,9 @@ body {
 main { display: grid; gap: 28px; max-width: 1120px; margin: auto; align-items: start; }
 @media (min-width: 900px) {
   main { grid-template-columns: minmax(0, 560px) minmax(0, 1fr); gap: 40px; }
+}
+/* Only pin the card when all of it, stamp button included, fits on screen. */
+@media (min-width: 900px) and (min-height: 840px) {
   .card { position: sticky; top: 24px; }
 }
 h1, h2 { font-family: Kreon, Georgia, serif; margin: 0; line-height: 1.1; }
@@ -27,7 +32,7 @@ h1, h2 { font-family: Kreon, Georgia, serif; margin: 0; line-height: 1.1; }
 }
 .card h1 {
   border: 3px dashed var(--pink); border-radius: 17px; padding: 14px;
-  text-align: center; color: var(--pink); font-size: clamp(48px, 13vw, 84px); line-height: 1;
+  text-align: center; color: #e0368a; font-size: clamp(48px, 13vw, 84px); line-height: 1;
 }
 .grid {
   display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2px;
@@ -63,7 +68,7 @@ button:not(.square) {
 #stamp { background: var(--hot); color: #fff; }
 [hidden] { display: none !important; }
 
-.news-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; }
+.news-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 44px; margin-bottom: 10px; }
 .news h2 { font-size: 26px; text-wrap: balance; }
 .note { color: var(--soft); font-size: 14px; }
 #stories { list-style: none; margin: 0 0 16px; padding: 0; }

@@ -13,8 +13,11 @@ const save = (store, key, value) => { try { window[store].setItem(key, JSON.stri
 // The layout lasts for the browser session; stamps last until you remove them.
 let order = load("sessionStorage", "order");
 if (!isPermutation(order, ids)) save("sessionStorage", "order", (order = shuffle(ids)));
-const savedStamps = load("localStorage", "stamps");
-const stamped = new Set(["free", ...(Array.isArray(savedStamps) ? savedStamps : []).filter((id) => byId.has(id))]);
+const readStamps = () => {
+  const saved = load("localStorage", "stamps");
+  return Array.isArray(saved) ? new Set(["free", ...saved.filter((id) => byId.has(id))]) : null;
+};
+let stamped = readStamps() ?? new Set(["free"]);
 
 let selected = null, stories = [], shown = PAGE, newsState = "loading";
 
@@ -39,7 +42,7 @@ function renderCard() {
   const inLine = new Set(lines.flat().map((i) => order[i]));
   for (const [id, button] of buttons) {
     button.setAttribute("aria-pressed", id === selected);
-    button.setAttribute("aria-label", byId.get(id).text + (stamped.has(id) ? " (stamped)" : ""));
+    button.setAttribute("aria-label", byId.get(id).text + (inLine.has(id) ? " (stamped, in a winning line)" : stamped.has(id) ? " (stamped)" : ""));
     button.classList.toggle("stamped", stamped.has(id));
     button.classList.toggle("line", inLine.has(id));
   }
@@ -85,11 +88,14 @@ function renderNews() {
 function render() { renderCard(); renderNews(); }
 
 $("stamp").onclick = () => {
-  if (!stamped.delete(selected)) stamped.add(selected);
+  const remove = stamped.has(selected);
+  stamped = readStamps() ?? stamped; // another tab may have stamped since
+  if (remove) stamped.delete(selected); else stamped.add(selected);
   save("localStorage", "stamps", [...stamped]);
   renderCard();
 };
-$("all").onclick = () => { selected = null; shown = PAGE; render(); };
+window.addEventListener("storage", () => { stamped = readStamps() ?? new Set(["free"]); renderCard(); });
+$("all").onclick = () => { selected = null; shown = PAGE; render(); $("news-title").focus(); };
 $("more").onclick = () => {
   const first = shown;
   shown += PAGE;
@@ -102,7 +108,7 @@ try {
   const response = await fetch("news.json", { cache: "no-cache" });
   if (!response.ok) throw new Error(`HTTP ${response.status}`);
   const news = await response.json();
-  stories = news.stories;
+  stories = news.stories.filter((s) => byId.has(s.square));
   $("updated").textContent = `Updated ${timeFormat.format(news.updated * 1000)}.`;
   newsState = "ready";
 } catch (error) {
