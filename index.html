@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2027 Bingo</title>
+<meta name="description" content="A 2027 AI bingo card, shuffled for every browser session, with live headlines for each square.">
+<meta property="og:title" content="2027 Bingo">
+<meta property="og:description" content="Your own shuffled card, with live headlines for each square.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 10'><circle cx='5' cy='5' r='4.5' fill='%23d6246e'/></svg>">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Kreon:wght@600&family=Varela+Round&display=swap">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<main>
+  <section class="card" aria-label="Bingo card">
+    <header><h1>2027</h1></header>
+    <div id="grid" class="grid"></div>
+    <div class="bar">
+      <p id="status" role="status"></p>
+      <button id="stamp" type="button" hidden></button>
+    </div>
+  </section>
+  <section class="news" aria-labelledby="news-title">
+    <div class="news-head">
+      <h2 id="news-title">In the news</h2>
+      <button id="all" type="button" hidden>Show all</button>
+    </div>
+    <p id="news-note" class="note" role="status">Fetching headlines…</p>
+    <ol id="stories"></ol>
+    <button id="more" type="button" hidden>Show more</button>
+    <p class="note">Headlines from <a href="https://hn.algolia.com/">Hacker News</a>, last 60 days, matched by keyword. A headline is a hint, not proof: you decide when to stamp. <span id="updated"></span></p>
+  </section>
+</main>
+<noscript><p class="note">This card needs JavaScript to shuffle.</p></noscript>
+</body>
+</html>

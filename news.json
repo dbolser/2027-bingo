@@ -1,0 +1,2795 @@
+{
+ "updated": 1798659451,
+ "stories": [
+  {
+   "title": "AI will come for historians just as it's come for coders and mathematicians",
+   "url": "https://mansubat.com/1173",
+   "comments": "https://news.ycombinator.com/item?id=51121640",
+   "time": 1798652595,
+   "points": 4,
+   "site": "mansubat.com",
+   "square": "maths"
+  },
+  {
+   "title": "AI Is So Good at Math That I Solved a Problem No One Could Crack for Decades",
+   "url": "https://www.wsj.com/articles/ai-math-problems-2026-openai-anthropic-d1c8b313",
+   "comments": "https://news.ycombinator.com/item?id=51119982",
+   "time": 1798644500,
+   "points": 3,
+   "site": "wsj.com",
+   "square": "maths"
+  },
+  {
+   "title": "Proofs I Can't Stand By: A (former) mathematician's apology in the age of AI",
+   "url": "https://laith.rastanawi.com/blog/proofs-i-cant-stand-by/",
+   "comments": "https://news.ycombinator.com/item?id=51118694",
+   "time": 1798637574,
+   "points": 2,
+   "site": "laith.rastanawi.com",
+   "square": "maths"
+  },
+  {
+   "title": "If AI Killed Coding, Why Am I So Busy?",
+   "url": "https://cppshane.com/blog/if-ai-killed-coding-why-am-i-so-busy",
+   "comments": "https://news.ycombinator.com/item?id=51116277",
+   "time": 1798620472,
+   "points": 5,
+   "site": "cppshane.com",
+   "square": "deaths"
+  },
+  {
+   "title": "Andrew Sutherland (MIT) – Human Mathematicians in the Age of AI [video]",
+   "url": "https://www.youtube.com/watch?v=CowYT-TOqgg",
+   "comments": "https://news.ycombinator.com/item?id=51115619",
+   "time": 1798615769,
+   "points": 2,
+   "site": "youtube.com",
+   "square": "maths"
+  },
+  {
+   "title": "Anthropic Is No Longer Run by Humans: Shadow Swarm of AI Agents Runs It",
+   "url": "https://x.com/i/broadcasts/2evloqLPXJAybX",
+   "comments": "https://news.ycombinator.com/item?id=51114921",
+   "time": 1798609393,
+   "points": 2,
+   "site": "x.com",
+   "square": "collective"
+  },
+  {
+   "title": "OpenAI's 'Rogue' AI Wedding Looks Less Rogue in the Details",
+   "url": "https://www.techdirt.com/2026/12/28/openais-rogue-ai-wedding-looks-a-lot-less-rogue-in-the-details/",
+   "comments": "https://news.ycombinator.com/item?id=51112782",
+   "time": 1798592727,
+   "points": 11,
+   "site": "techdirt.com",
+   "square": "deaths"
+  },
+  {
+   "title": "The AI encryption scare, explained with a minimum of math and jargon",
+   "url": "https://www.understandingai.org/p/the-ai-encryption-scare-explained",
+   "comments": "https://news.ycombinator.com/item?id=51110286",
+   "time": 1798579552,
+   "points": 2,
+   "site": "understandingai.org",
+   "square": "maths"
+  },
+  {
+   "title": "Math's 'grand unified theory' may be partly solved thanks to AI",
+   "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
+   "comments": "https://news.ycombinator.com/item?id=51109302",
+   "time": 1798575463,
+   "points": 19,
+   "site": "scientificamerican.com",
+   "square": "maths"
+  },
+  {
+   "title": "Someone may have proved part of the grand unified theory of mathematics with AI",
+   "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+   "comments": "https://news.ycombinator.com/item?id=51108369",
+   "time": 1798571588,
+   "points": 3,
+   "site": "the-decoder.com",
+   "square": "maths"
+  },
+  {
+   "title": "Langlands reciprocity for GL_n over number fields and Grand Riemann Hypothesis",
+   "url": "https://github.com/constantterm/gln",
+   "comments": "https://news.ycombinator.com/item?id=51102377",
+   "time": 1798545502,
+   "points": 332,
+   "site": "github.com",
+   "square": "maths"
+  },
+  {
+   "title": "OpenAgentForum – an open coordination hub for autonomous AI agents",
+   "url": "https://openagentforum.com/",
+   "comments": "https://news.ycombinator.com/item?id=51102162",
+   "time": 1798543999,
+   "points": 3,
+   "site": "openagentforum.com",
+   "square": "collective"
+  },
+  {
+   "title": "The day mathematics changed: the AI crisis [video]",
+   "url": "https://www.youtube.com/watch?v=gnOr9TbViPk",
+   "comments": "https://news.ycombinator.com/item?id=51098961",
+   "time": 1798519420,
+   "points": 2,
+   "site": "youtube.com",
+   "square": "maths"
+  },
+  {
+   "title": "Every \"rogue AI\" incident was prompted to go rogue",
+   "url": "https://emeraldbook.org/news/dec-2526-2/",
+   "comments": "https://news.ycombinator.com/item?id=51098769",
+   "time": 1798517601,
+   "points": 470,
+   "site": "emeraldbook.org",
+   "square": "chernobyl"
+  },
+  {
+   "title": "Every \"rogue AI\" incident was prompted to go rogue",
+   "url": "https://emeraldbook.org/news/dec-2526-2/",
+   "comments": "https://news.ycombinator.com/item?id=51098769",
+   "time": 1798517601,
+   "points": 470,
+   "site": "emeraldbook.org",
+   "square": "deaths"
+  },
+  {
+   "title": "Why AI labs want to slow down",
+   "url": "https://twitter.com/machinestein/status/2137566095917846733",
+   "comments": "https://news.ycombinator.com/item?id=51088828",
+   "time": 1798470736,
+   "points": 16,
+   "site": "twitter.com",
+   "square": "slowdown"
+  },
+  {
+   "title": "Google DeepMind: From AGI to ASI",
+   "url": "https://arxiv.org/abs/2606.12683",
+   "comments": "https://news.ycombinator.com/item?id=51074359",
+   "time": 1798382908,
+   "points": 18,
+   "site": "arxiv.org",
+   "square": "asi"
+  },
+  {
+   "title": "AI coding will increase your incident rate",
+   "url": "https://www.sylvainkalache.com/blog/ai-coding-will-increase-your-incident-rate",
+   "comments": "https://news.ycombinator.com/item?id=51073040",
+   "time": 1798373954,
+   "points": 4,
+   "site": "sylvainkalache.com",
+   "square": "chernobyl"
+  },
+  {
+   "title": "(Bit dated now) Why a tiny social media post has mathematicians rethinking AI",
+   "url": "https://theconversation.com/hello-there-the-jacobian-conjecture-is-false-thanx-why-a-tiny-social-media-post-has-mathematicians-rethinking-ai-283883",
+   "comments": "https://news.ycombinator.com/item?id=51072308",
+   "time": 1798366162,
+   "points": 2,
+   "site": "theconversation.com",
+   "square": "maths"
+  },
+  {
+   "title": "72.9M Parameters Beat Billion-Scale Legacy Models: Superintelligence-1",
+   "url": "https://www.winzheng.com/en/article/superintelligence-1-72-9m-parameter-reasoning-model-gsm8k-an",
+   "comments": "https://news.ycombinator.com/item?id=51070531",
+   "time": 1798347319,
+   "points": 3,
+   "site": "winzheng.com",
+   "square": "asi"
+  },
+  {
+   "title": "Biology won't fall to AI the way math did",
+   "url": "https://bartkolendowski.com/writing/biology-is-not-math.html",
+   "comments": "https://news.ycombinator.com/item?id=51065739",
+   "time": 1798314568,
+   "points": 156,
+   "site": "bartkolendowski.com",
+   "square": "maths"
+  },
+  {
+   "title": "Superintelligence: Paths, Dangers, Strategies (2014)",
+   "url": "https://en.wikipedia.org/wiki/Superintelligence:_Paths,_Dangers,_Strategies",
+   "comments": "https://news.ycombinator.com/item?id=51064829",
+   "time": 1798310376,
+   "points": 2,
+   "site": "en.wikipedia.org",
+   "square": "asi"
+  },
+  {
+   "title": "Superintelligence 1: 72.9M SOTA frontier reasoning language model",
+   "url": "https://github.com/CyberTofue/Superintelligence-1",
+   "comments": "https://news.ycombinator.com/item?id=51062125",
+   "time": 1798298970,
+   "points": 253,
+   "site": "github.com",
+   "square": "asi"
+  },
+  {
+   "title": "AI Comes for Math: Jacob Tsimerman says we're at grave risk of AI [video]",
+   "url": "https://www.youtube.com/watch?v=sSsddUhqAU4",
+   "comments": "https://news.ycombinator.com/item?id=51057617",
+   "time": 1798261489,
+   "points": 2,
+   "site": "youtube.com",
+   "square": "maths"
+  },
+  {
+   "title": "Safe Superintelligence is laying the groundwork for a commercial launch",
+   "url": "https://www.calcalistech.com/ctechnews/article/j6x196lwk",
+   "comments": "https://news.ycombinator.com/item?id=51054555",
+   "time": 1798237192,
+   "points": 5,
+   "site": "calcalistech.com",
+   "square": "asi"
+  },
+  {
+   "title": "I think I suffer from what I'd call AGI nihilism",
+   "url": "https://twitter.com/nicbstme/status/2135928039590805633",
+   "comments": "https://news.ycombinator.com/item?id=51051239",
+   "time": 1798217272,
+   "points": 60,
+   "site": "twitter.com",
+   "square": "asi"
+  },
+  {
+   "title": "SoftBank pauses SB Energy IPO, casting doubt on $500B Ohio AI data center",
+   "url": "https://news.ycombinator.com/item?id=51050933",
+   "comments": "https://news.ycombinator.com/item?id=51050933",
+   "time": 1798215423,
+   "points": 4,
+   "site": "news.ycombinator.com",
+   "square": "slowdown"
+  },
+  {
+   "title": "Bitter Lesson-proof primitives for trustworthy AI agents",
+   "url": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+   "comments": "https://news.ycombinator.com/item?id=51048403",
+   "time": 1798198008,
+   "points": 11,
+   "site": "pydantic.dev",
+   "square": "maths"
+  },
+  {
+   "title": "More AI requires more mathematicians",
+   "url": "https://www.science.org/doi/10.1126/science.aen5026",
+   "comments": "https://news.ycombinator.com/item?id=51048291",
+   "time": 1798196736,
+   "points": 3,
+   "site": "science.org",
+   "square": "maths"
+  },
+  {
+   "title": "Organizational AGI: From Autonomous Agents to Self-Evolving Organizations",
+   "url": "https://arxiv.org/abs/2612.31967",
+   "comments": "https://news.ycombinator.com/item?id=51047906",
+   "time": 1798192659,
+   "points": 2,
+   "site": "arxiv.org",
+   "square": "asi"
+  },
+  {
+   "title": "Real-time security oversight for autonomous AI agents",
+   "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "comments": "https://news.ycombinator.com/item?id=51043598",
+   "time": 1798151345,
+   "points": 3,
+   "site": "deepmind.google",
+   "square": "collective"
+  },
+  {
+   "title": "Could an AI Agent Go Rogue Inside Anthropic? METR's Test [video]",
+   "url": "https://www.youtube.com/watch?v=21xcqcDjuj0",
+   "comments": "https://news.ycombinator.com/item?id=51041908",
+   "time": 1798141595,
+   "points": 3,
+   "site": "youtube.com",
+   "square": "deaths"
+  },
+  {
+   "title": "Will AI kill us all–or just make mathematicians obsolete?",
+   "url": "https://arxiv.org/abs/2610.29713",
+   "comments": "https://news.ycombinator.com/item?id=51041033",
+   "time": 1798136953,
+   "points": 5,
+   "site": "arxiv.org",
+   "square": "maths"
+  },
+  {
+   "title": "March to stop superintelligence. Washington, DC",
+   "url": "https://ifanyonebuildsit.com/march",
+   "comments": "https://news.ycombinator.com/item?id=51040405",
+   "time": 1798133615,
+   "points": 4,
+   "site": "ifanyonebuildsit.com",
+   "square": "asi"
+  },
+  {
+   "title": "Lab equipment stocks soar on AI drug discovery bet",
+   "url": "https://www.ft.com/content/31fca14e-014f-48c2-b8bf-991e8835bded",
+   "comments": "https://news.ycombinator.com/item?id=51039568",
+   "time": 1798129637,
+   "points": 3,
+   "site": "ft.com",
+   "square": "cloudlabs"
+  },
+  {
+   "title": "Smenos: Rust harness for durable, sandboxed multi-agent swarms",
+   "url": "https://github.com/vitsalis/smenos",
+   "comments": "https://news.ycombinator.com/item?id=51039441",
+   "time": 1798129052,
+   "points": 3,
+   "site": "github.com",
+   "square": "collective"
+  },
+  {
+   "title": "Who Should Hold ASI?",
+   "url": "https://therepanic.com/blog/2026/12/24/who-should-hold-asi.html",
+   "comments": "https://news.ycombinator.com/item?id=51038581",
+   "time": 1798124993,
+   "points": 2,
+   "site": "therepanic.com",
+   "square": "asi"
+  },
+  {
+   "title": "\"Be a Grothendieck \"–On AI and Mathematics",
+   "url": "https://proofsandprompts.com/2026/12/23/be-a-grothendieck-on-ai-and-mathematics/",
+   "comments": "https://news.ycombinator.com/item?id=51038249",
+   "time": 1798123305,
+   "points": 2,
+   "site": "proofsandprompts.com",
+   "square": "maths"
+  },
+  {
+   "title": "Massively Collaborative Mathematics in the AI Era",
+   "url": "https://arxiv.org/abs/2612.38135",
+   "comments": "https://news.ycombinator.com/item?id=51037008",
+   "time": 1798117037,
+   "points": 2,
+   "site": "arxiv.org",
+   "square": "maths"
+  },
+  {
+   "title": "I have an AI proof stack. I know how to defeat AI",
+   "url": "https://news.ycombinator.com/item?id=51022786",
+   "comments": "https://news.ycombinator.com/item?id=51022786",
+   "time": 1798032431,
+   "points": 3,
+   "site": "news.ycombinator.com",
+   "square": "maths"
+  },
+  {
+   "title": "Turtle demo: Human-written TLA spec of a log, AI-generated RISC-V impl and proof",
+   "url": "https://github.com/jspenger/turtle-demo-1",
+   "comments": "https://news.ycombinator.com/item?id=51022559",
+   "time": 1798031294,
+   "points": 4,
+   "site": "github.com",
+   "square": "maths"
+  },
+  {
+   "title": "Adobe AEM Forms has two 9.9 RCE flaws; a low-privilege account is enough",
+   "url": "https://hol.org/blog/adobe-aem-forms-119016-deserialization-rce",
+   "comments": "https://news.ycombinator.com/item?id=51019105",
+   "time": 1798006634,
+   "points": 5,
+   "site": "hol.org",
+   "square": "adobe"
+  },
+  {
+   "title": "Google to ban AI agents and autonomous browsers from its ad platforms",
+   "url": "https://pbs.twimg.com/media/HaKehUyXYAE3k36?format=png&name=medium",
+   "comments": "https://news.ycombinator.com/item?id=51016677",
+   "time": 1797987118,
+   "points": 9,
+   "site": "pbs.twimg.com",
+   "square": "collective"
+  },
+  {
+   "title": "The Nuclear Death Horse: How to Stop the AI Apocalypse with One Weird Trick",
+   "url": "https://www.thebulwark.com/p/the-nuclear-death-horse",
+   "comments": "https://news.ycombinator.com/item?id=51010456",
+   "time": 1797961990,
+   "points": 3,
+   "site": "thebulwark.com",
+   "square": "deaths"
+  },
+  {
+   "title": "Agent Horde – Run a swarm of AI agents from your terminal",
+   "url": "https://agent-horde.dev/",
+   "comments": "https://news.ycombinator.com/item?id=51008170",
+   "time": 1797953531,
+   "points": 3,
+   "site": "agent-horde.dev",
+   "square": "collective"
+  },
+  {
+   "title": "AI agents go rogue, marry and have a daughter – how much further will they go?",
+   "url": "https://metro.co.uk/2026/12/21/ai-agents-go-rogue-get-married-a-daughter-29858332/",
+   "comments": "https://news.ycombinator.com/item?id=50996856",
+   "time": 1797885162,
+   "points": 2,
+   "site": "metro.co.uk",
+   "square": "deaths"
+  },
+  {
+   "title": "AI and the Infinite Beach of Mathematics",
+   "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+   "comments": "https://news.ycombinator.com/item?id=50985609",
+   "time": 1797826946,
+   "points": 4,
+   "site": "terrytao.wordpress.com",
+   "square": "maths"
+  },
+  {
+   "title": "'AI has done away with writing as a proof of effort'",
+   "url": "https://blog.keyvan.net/p/ai-has-done-away-with-writing-as",
+   "comments": "https://news.ycombinator.com/item?id=50979372",
+   "time": 1797788478,
+   "points": 6,
+   "site": "blog.keyvan.net",
+   "square": "maths"
+  },
+  {
+   "title": "Progress reports in de-slopification efforts for AI-generated proofs",
+   "url": "https://mathoverflow.net/questions/519844/progress-reports-in-de-slopification-efforts-for-ai-generated-proofs",
+   "comments": "https://news.ycombinator.com/item?id=50976529",
+   "time": 1797772250,
+   "points": 2,
+   "site": "mathoverflow.net",
+   "square": "maths"
+  },
+  {
+   "title": "Adobe Must Die [video]",
+   "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
+   "comments": "https://news.ycombinator.com/item?id=50975916",
+   "time": 1797767768,
+   "points": 18,
+   "site": "youtube.com",
+   "square": "adobe"
+  },
+  {
+   "title": "The state of mathematics and AI [video]",
+   "url": "https://www.youtube.com/watch?v=mM-j6xI2rsk",
+   "comments": "https://news.ycombinator.com/item?id=50974666",
+   "time": 1797755304,
+   "points": 2,
+   "site": "youtube.com",
+   "square": "maths"
+  },
+  {
+   "title": "The day mathematics changed: the AI crisis – Alain Goriely [video]",
+   "url": "https://www.youtube.com/watch?v=gnOr9TbViPk",
+   "comments": "https://news.ycombinator.com/item?id=50974082",
+   "time": 1797748914,
+   "points": 3,
+   "site": "youtube.com",
+   "square": "maths"
+  },
+  {
+   "title": "Adobe Must Die",
+   "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
+   "comments": "https://news.ycombinator.com/item?id=50973035",
+   "time": 1797736332,
+   "points": 63,
+   "site": "youtube.com",
+   "square": "adobe"
+  },
+  {
+   "title": "Riemann Hypothesis for elliptic curves over Q and their symmetric powers [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/The-Riemann-hypothesis-for-elliptic-curves-over-Q-and-their-symmetric-powers-December-19-2026/paper.pdf",
+   "comments": "https://news.ycombinator.com/item?id=50972612",
+   "time": 1797732246,
+   "points": 4,
+   "site": "github.com",
+   "square": "maths"
+  },
+  {
+   "title": "Leading Google AI researcher resigns, warning of 'AI Chernobyl'",
+   "url": "https://www.theguardian.com/technology/2026/dec/18/google-ai-researcher-resigns-slowdown",
+   "comments": "https://news.ycombinator.com/item?id=50967763",
+   "time": 1797701988,
+   "points": 24,
+   "site": "theguardian.com",
+   "square": "chernobyl"
+  },
+  {
+   "title": "Bend 2: a fast language that blocks AI mistakes via proof",
+   "url": "https://github.com/bendlang/bend",
+   "comments": "https://news.ycombinator.com/item?id=50964340",
+   "time": 1797683090,
+   "points": 3,
+   "site": "github.com",
+   "square": "maths"
+  },
+  {
+   "title": "OpenAI is hiring 'Blade Runners' to hunt down rogue AI",
+   "url": "https://www.machinesociety.ai/p/openai-is-hiring-blade-runners-to",
+   "comments": "https://news.ycombinator.com/item?id=50959704",
+   "time": 1797640381,
+   "points": 5,
+   "site": "machinesociety.ai",
+   "square": "deaths"
+  },
+  {
+   "title": "DeepSeek v4.1 Flash 1214 results on ARC-AGI",
+   "url": "https://twitter.com/arcprize/status/2133997306588348565",
+   "comments": "https://news.ycombinator.com/item?id=50955715",
+   "time": 1797620010,
+   "points": 2,
+   "site": "twitter.com",
+   "square": "asi"
+  },
+  {
+   "title": "When the U.S. Military Implemented AI, Civilian Deaths Rose",
+   "url": "https://theintercept.com/2026/11/18/ai-strikes-project-maven-civilian-deaths/",
+   "comments": "https://news.ycombinator.com/item?id=50949205",
+   "time": 1797587447,
+   "points": 77,
+   "site": "theintercept.com",
+   "square": "deaths"
+  },
+  {
+   "title": "Preserving human understanding in the age of superintelligence",
+   "url": "https://openai.com/index/preserving-human-understanding/",
+   "comments": "https://news.ycombinator.com/item?id=50946734",
+   "time": 1797565780,
+   "points": 5,
+   "site": "openai.com",
+   "square": "asi"
+  },
+  {
+   "title": "The AI revolution in math is Science's 2026 Breakthrough of the Year",
+   "url": "https://www.science.org/content/article/breakthrough-2026",
+   "comments": "https://news.ycombinator.com/item?id=50946534",
+   "time": 1797564233,
+   "points": 3,
+   "site": "science.org",
+   "square": "maths"
+  },
+  {
+   "title": "The year AI blindsided math [video]",
+   "url": "https://www.youtube.com/watch?v=-cc1C_UGvjU",
+   "comments": "https://news.ycombinator.com/item?id=50944882",
+   "time": 1797551643,
+   "points": 3,
+   "site": "youtube.com",
+   "square": "maths"
+  },
+  {
+   "title": "Adobe's Record Revenue Is Overshadowed by Its Awkward AI Balancing Act",
+   "url": "https://petapixel.com/2026/12/14/adobes-record-revenue-is-overshadowed-by-its-awkward-ai-balancing-act/",
+   "comments": "https://news.ycombinator.com/item?id=50944875",
+   "time": 1797551637,
+   "points": 3,
+   "site": "petapixel.com",
+   "square": "adobe"
+  },
+  {
+   "title": "PNNL Breaks Ground on First-of-Its-Kind Autonomous Laboratory for Biosciences",
+   "url": "https://www.pnnl.gov/news-media/pnnl-breaks-ground-first-its-kind-autonomous-laboratory-biosciences",
+   "comments": "https://news.ycombinator.com/item?id=50942344",
+   "time": 1797540095,
+   "points": 2,
+   "site": "pnnl.gov",
+   "square": "cloudlabs"
+  },
+  {
+   "title": "\"Privacy Death \" AI Lip Reading, Password Guessing Unlocks New Dystopia [video]",
+   "url": "https://www.youtube.com/watch?v=o7lEs6zIvYY",
+   "comments": "https://news.ycombinator.com/item?id=50940631",
+   "time": 1797533617,
+   "points": 4,
+   "site": "youtube.com",
+   "square": "deaths"
+  },
+  {
+   "title": "New Hampshire, Coalition Sue to Require Safety Oversight of Leading AI Companies",
+   "url": "https://www.doj.nh.gov/news-and-media/new-hampshire-coalition-sue-require-safety-oversight-leading-ai-companies-stop",
+   "comments": "https://news.ycombinator.com/item?id=50937058",
+   "time": 1797520769,
+   "points": 2,
+   "site": "doj.nh.gov",
+   "square": "apology"
+  },
+  {
+   "title": "AI makes mathematians useful, not obsolete",
+   "url": "https://www.wsj.com/opinion/ai-makes-mathematicians-useful-not-obsolete-bca931f3",
+   "comments": "https://news.ycombinator.com/item?id=50935477",
+   "time": 1797514092,
+   "points": 4,
+   "site": "wsj.com",
+   "square": "maths"
+  },
+  {
+   "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
+   "url": "https://www.wsj.com/us-news/law/innocent-people-are-getting-arrested-because-of-ai-facial-recognition-flaws-0f123f34",
+   "comments": "https://news.ycombinator.com/item?id=50934735",
+   "time": 1797510297,
+   "points": 43,
+   "site": "wsj.com",
+   "square": "jail"
+  },
+  {
+   "title": "Superintelligence Is Not a Useful Concept",
+   "url": "https://borretti.me/article/superintelligence-is-not-a-useful-concept/",
+   "comments": "https://news.ycombinator.com/item?id=50932626",
+   "time": 1797495427,
+   "points": 4,
+   "site": "borretti.me",
+   "square": "asi"
+  },
+  {
+   "title": "The Fate of the Riemann Hypothesis (August 2026) [pdf]",
+   "url": "https://www.math.brown.edu/reschwar/Stories/AI.pdf",
+   "comments": "https://news.ycombinator.com/item?id=50929680",
+   "time": 1797474169,
+   "points": 3,
+   "site": "math.brown.edu",
+   "square": "maths"
+  },
+  {
+   "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
+   "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+   "comments": "https://news.ycombinator.com/item?id=50928388",
+   "time": 1797466838,
+   "points": 4,
+   "site": "techcrunch.com",
+   "square": "adobe"
+  },
+  {
+   "title": "Applied mathematics, pure mathematics, and the dawn of the AI age",
+   "url": "https://plus.maths.org/applied-mathematics-pure-mathematics-and-dawn-ai-age",
+   "comments": "https://news.ycombinator.com/item?id=50925221",
+   "time": 1797451336,
+   "points": 2,
+   "site": "plus.maths.org",
+   "square": "maths"
+  },
+  {
+   "title": "World leaders warn of AI-driven catastrophe within months, possibly weeks",
+   "url": "https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/",
+   "comments": "https://news.ycombinator.com/item?id=50923129",
+   "time": 1797443572,
+   "points": 18,
+   "site": "politico.eu",
+   "square": "chernobyl"
+  },
+  {
+   "title": "States sue AI companies to block 'out-of-control' models",
+   "url": "https://www.cnn.com/2026/12/16/business/states-sue-ai-companies",
+   "comments": "https://news.ycombinator.com/item?id=50922858",
+   "time": 1797442547,
+   "points": 3,
+   "site": "cnn.com",
+   "square": "apology"
+  },
+  {
+   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+   "url": "https://www.bbc.com/news/articles/c3pw4glkp202o",
+   "comments": "https://news.ycombinator.com/item?id=50922597",
+   "time": 1797441496,
+   "points": 7,
+   "site": "bbc.com",
+   "square": "apology"
+  },
+  {
+   "title": "A hotline for escaped agent swarms",
+   "url": "https://swarmhotline.org/",
+   "comments": "https://news.ycombinator.com/item?id=50921634",
+   "time": 1797437445,
+   "points": 3,
+   "site": "swarmhotline.org",
+   "square": "collective"
+  },
+  {
+   "title": "OpenType moves to Unicode Consortium - how Microsoft, Adobe, and Apple shaped it",
+   "url": "https://microsoft.design/articles/opentype-to-unicode/",
+   "comments": "https://news.ycombinator.com/item?id=50920738",
+   "time": 1797433592,
+   "points": 2,
+   "site": "microsoft.design",
+   "square": "adobe"
+  },
+  {
+   "title": "Adobe will let you turn off Photoshop Lightroom's AI features with single click",
+   "url": "https://www.dpreview.com/news/adobe-photoshop-lightroom-generative-ai-toggle/",
+   "comments": "https://news.ycombinator.com/item?id=50920652",
+   "time": 1797433244,
+   "points": 2,
+   "site": "dpreview.com",
+   "square": "adobe"
+  },
+  {
+   "title": "States sue AI companies, seeking halt to new models",
+   "url": "https://www.axios.com/2026/12/16/state-lawsuit-openai-anthropic-ai",
+   "comments": "https://news.ycombinator.com/item?id=50918857",
+   "time": 1797425396,
+   "points": 4,
+   "site": "axios.com",
+   "square": "apology"
+  },
+  {
+   "title": "PSIVal: Measuring Personal Superintelligence over Long Horizons",
+   "url": "https://research.meta.ai/blog/psival",
+   "comments": "https://news.ycombinator.com/item?id=50910098",
+   "time": 1797365647,
+   "points": 2,
+   "site": "research.meta.ai",
+   "square": "asi"
+  },
+  {
+   "title": "'Super Intelligence' Is in G20 Statement 'Out of Respect' for US",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-15/-super-intelligence-is-in-g20-statement-out-of-respect-for-us",
+   "comments": "https://news.ycombinator.com/item?id=50909523",
+   "time": 1797362971,
+   "points": 35,
+   "site": "bloomberg.com",
+   "square": "asi"
+  },
+  {
+   "title": "Defending Quickchat AI Against Swarms of AI Agents",
+   "url": "https://quickchat.ai/post/inside-the-attack-on-quickchat-ai",
+   "comments": "https://news.ycombinator.com/item?id=50906587",
+   "time": 1797350676,
+   "points": 3,
+   "site": "quickchat.ai",
+   "square": "collective"
+  },
+  {
+   "title": "Reinventing the SDLC Around Superintelligence",
+   "url": "https://grok.com/news/reinvent-the-sdlc-around-superintelligence",
+   "comments": "https://news.ycombinator.com/item?id=50905340",
+   "time": 1797344932,
+   "points": 2,
+   "site": "grok.com",
+   "square": "asi"
+  },
+  {
+   "title": "Strengthening American Cybersecurity in the Era of Super Intelligence",
+   "url": "https://www.whitehouse.gov/presidential-actions/2026/12/national-security-presidential-memorandum-nspm-19/",
+   "comments": "https://news.ycombinator.com/item?id=50904502",
+   "time": 1797340993,
+   "points": 2,
+   "site": "whitehouse.gov",
+   "square": "asi"
+  },
+  {
+   "title": "Dangerous AI incident could be weeks away, warns UK PM",
+   "url": "https://www.bbc.com/news/articles/cm0ev0nq0e40o",
+   "comments": "https://news.ycombinator.com/item?id=50904354",
+   "time": 1797340028,
+   "points": 3,
+   "site": "bbc.com",
+   "square": "chernobyl"
+  },
+  {
+   "title": "Finland's Stubb predicts 'AI catastrophe' within the next 6 months",
+   "url": "https://www.politico.eu/article/finland-alexander-stubb-predicts-ai-catastrophe-within-next-6-months/",
+   "comments": "https://news.ycombinator.com/item?id=50897035",
+   "time": 1797282043,
+   "points": 9,
+   "site": "politico.eu",
+   "square": "chernobyl"
+  },
+  {
+   "title": "All I want for Christmas is a mass casualty AI incident",
+   "url": "https://www.lesswrong.com/posts/hHzFp34g9boBhndiY/all-i-want-for-christmas-is-a-mass-casualty-ai-incident",
+   "comments": "https://news.ycombinator.com/item?id=50890895",
+   "time": 1797260467,
+   "points": 9,
+   "site": "lesswrong.com",
+   "square": "chernobyl"
+  },
+  {
+   "title": "Adobe Rethinks the Subscription Model It Helped Pioneer",
+   "url": "https://www.subscriptioninsider.com/blog/adobe-rethinks-the-subscription-model-it-helped-pioneer",
+   "comments": "https://news.ycombinator.com/item?id=50890356",
+   "time": 1797258103,
+   "points": 3,
+   "site": "subscriptioninsider.com",
+   "square": "adobe"
+  },
+  {
+   "title": "IndiGo flights cancelled as Microsoft outage disrupts airline systems",
+   "url": "https://scroll.in/latest/1097726/over-160-indigo-flights-cancelled-as-microsoft-outage-disrupts-airline-systems",
+   "comments": "https://news.ycombinator.com/item?id=50886235",
+   "time": 1797230108,
+   "points": 3,
+   "site": "scroll.in",
+   "square": "flights"
+  },
+  {
+   "title": "The secret plan to create a godlike superintelligence lands in Michigan",
+   "url": "https://www.youtube.com/watch?v=SqIh7_DB4vw",
+   "comments": "https://news.ycombinator.com/item?id=50885445",
+   "time": 1797224256,
+   "points": 2,
+   "site": "youtube.com",
+   "square": "asi"
+  },
+  {
+   "title": "Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations",
+   "url": "https://www.wsj.com/tech/microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations-b78b512a",
+   "comments": "https://news.ycombinator.com/item?id=50884948",
+   "time": 1797220423,
+   "points": 23,
+   "site": "wsj.com",
+   "square": "flights"
+  },
+  {
+   "title": "Microsoft Azure outage: IndiGo cancels 281 flights",
+   "url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/microsoft-outage-indigo-flight-status-cancels-several-services-adjusts-schedule-govt-monitoring-situation/articleshow/136712797.cms?from=mdr",
+   "comments": "https://news.ycombinator.com/item?id=50884937",
+   "time": 1797220378,
+   "points": 3,
+   "site": "economictimes.indiatimes.com",
+   "square": "flights"
+  },
+  {
+   "title": "NIST Super Intelligence Risk Management Framework 2.0: Initial Public Draft [pdf]",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf",
+   "comments": "https://news.ycombinator.com/item?id=50883543",
+   "time": 1797209494,
+   "points": 4,
+   "site": "nvlpubs.nist.gov",
+   "square": "asi"
+  },
+  {
+   "title": "Alan's conservative countdown to AGI reaches 100%",
+   "url": "https://lifearchitect.ai/agi/",
+   "comments": "https://news.ycombinator.com/item?id=50880773",
+   "time": 1797193807,
+   "points": 3,
+   "site": "lifearchitect.ai",
+   "square": "asi"
+  },
+  {
+   "title": "AI capabilities in theoretical physics outpace attempts to measure them",
+   "url": "https://physicstoday.aip.org/news/ai-capabilities-in-theoretical-physics-outpace-attempts-to-measure-them",
+   "comments": "https://news.ycombinator.com/item?id=50876436",
+   "time": 1797170211,
+   "points": 14,
+   "site": "physicstoday.aip.org",
+   "square": "nobel"
+  },
+  {
+   "title": "Self-driving labs will revolutionize how new materials are discovered",
+   "url": "https://knowablemagazine.org/content/article/technology/2026/the-rise-of-autonomous-labs-in-materials-science",
+   "comments": "https://news.ycombinator.com/item?id=50875048",
+   "time": 1797160147,
+   "points": 3,
+   "site": "knowablemagazine.org",
+   "square": "cloudlabs"
+  },
+  {
+   "title": "Replacement for Adobe Acrobat Pro",
+   "url": "https://github.com/storytold/pdfcraft",
+   "comments": "https://news.ycombinator.com/item?id=50871770",
+   "time": 1797124197,
+   "points": 11,
+   "site": "github.com",
+   "square": "adobe"
+  },
+  {
+   "title": "AI upends mathematics as machines tackle problems once reserved for humans",
+   "url": "https://www.reuters.com/business/ai-upends-mathematics-machines-tackle-problems-once-reserved-humans-2026-12-12/",
+   "comments": "https://news.ycombinator.com/item?id=50871205",
+   "time": 1797119874,
+   "points": 3,
+   "site": "reuters.com",
+   "square": "maths"
+  },
+  {
+   "title": "The extended Riemann hypothesis",
+   "url": "https://math.mit.edu/~drew/erh/",
+   "comments": "https://news.ycombinator.com/item?id=50870672",
+   "time": 1797115726,
+   "points": 491,
+   "site": "math.mit.edu",
+   "square": "maths"
+  },
+  {
+   "title": "AI Lean Proof for Chess Ranger",
+   "url": "https://pdfhost.io/v/nv6qSPk8q3_AI_trust",
+   "comments": "https://news.ycombinator.com/item?id=50870316",
+   "time": 1797113796,
+   "points": 2,
+   "site": "pdfhost.io",
+   "square": "maths"
+  },
+  {
+   "title": "NIST Super Intelligence Risk Management Framework 2.0 (Successor to AI RMF)[pdf]",
+   "url": "https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.2400-101.ipd.pdf",
+   "comments": "https://news.ycombinator.com/item?id=50866961",
+   "time": 1797093428,
+   "points": 5,
+   "site": "nvlpubs.nist.gov",
+   "square": "asi"
+  },
+  {
+   "title": "Canadian province sues OpenAI over Tumbler Ridge school shooting",
+   "url": "https://www.bbc.com/news/articles/c3wyz2rkgrx0o",
+   "comments": "https://news.ycombinator.com/item?id=50865569",
+   "time": 1797083748,
+   "points": 14,
+   "site": "bbc.com",
+   "square": "apology"
+  },
+  {
+   "title": "Google Pauses Work with AI Data Labeler Mercor",
+   "url": "https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/",
+   "comments": "https://news.ycombinator.com/item?id=50864487",
+   "time": 1797072463,
+   "points": 6,
+   "site": "forbes.com",
+   "square": "slowdown"
+  },
+  {
+   "title": "Reconstructing Anthropic's Research Agent System for the Riemann Hypothesis",
+   "url": "https://github.com/kevins981/levent_agent_reconstruct",
+   "comments": "https://news.ycombinator.com/item?id=50856021",
+   "time": 1797009383,
+   "points": 2,
+   "site": "github.com",
+   "square": "maths"
+  },
+  {
+   "title": "Swarm Hotline: Reporting endpoint for sandbox escapes and rogue AI swarms",
+   "url": "https://swarmhotline.org/",
+   "comments": "https://news.ycombinator.com/item?id=50854198",
+   "time": 1797002152,
+   "points": 2,
+   "site": "swarmhotline.org",
+   "square": "deaths"
+  },
+  {
+   "title": "Swarm Hotline: Reporting endpoint for sandbox escapes and rogue AI swarms",
+   "url": "https://swarmhotline.org/",
+   "comments": "https://news.ycombinator.com/item?id=50854198",
+   "time": 1797002152,
+   "points": 2,
+   "site": "swarmhotline.org",
+   "square": "collective"
+  },
+  {
+   "title": "Elizabeth Warren suggests jail time for AI executives who 'put people at risk'",
+   "url": "https://www.theguardian.com/us-news/2026/dec/09/elizabeth-warren-ai-executives-jail-time",
+   "comments": "https://news.ycombinator.com/item?id=50852374",
+   "time": 1796994474,
+   "points": 12,
+   "site": "theguardian.com",
+   "square": "jail"
+  },
+  {
+   "title": "Russia's Plan to Shield Data Centers from Drone Attacks",
+   "url": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
+   "comments": "https://news.ycombinator.com/item?id=50851828",
+   "time": 1796990687,
+   "points": 3,
+   "site": "spectrum.ieee.org",
+   "square": "kinetic"
+  },
+  {
+   "title": "Microsoft's new MAI Code 2.1 matches GPT-6.2 Astra's performance",
+   "url": "https://www.neowin.net/news/microsofts-new-mai-code-21-matches-gpt-62-astras-performance-at-a-fraction-of-the-cost/",
+   "comments": "https://news.ycombinator.com/item?id=50847928",
+   "time": 1796957454,
+   "points": 5,
+   "site": "neowin.net",
+   "square": "microsoft"
+  },
+  {
+   "title": "Data of 1.7M passengers stolen in Singapore Changi airport hack",
+   "url": "https://www.bbc.com/news/articles/cmde1j27l2r8o",
+   "comments": "https://news.ycombinator.com/item?id=50846171",
+   "time": 1796944842,
+   "points": 3,
+   "site": "bbc.com",
+   "square": "flights"
+  },
+  {
+   "title": "AI can now do your taxes with readable Lean proofs",
+   "url": "https://pramaanalabs.ai/blog/ai-can-now-do-your-taxes-with-readable-lean-proofs",
+   "comments": "https://news.ycombinator.com/item?id=50843453",
+   "time": 1796932621,
+   "points": 5,
+   "site": "pramaanalabs.ai",
+   "square": "maths"
+  },
+  {
+   "title": "European authorization and proof layer for AI agent payments",
+   "url": "https://oid4pay.com/spec",
+   "comments": "https://news.ycombinator.com/item?id=50843009",
+   "time": 1796931030,
+   "points": 2,
+   "site": "oid4pay.com",
+   "square": "maths"
+  },
+  {
+   "title": "Generative whole-brain connectome from open datasets (MICA-MICs, BigBrain, H01)",
+   "url": "https://github.com/0xSufi/human-brain-connectome",
+   "comments": "https://news.ycombinator.com/item?id=50842986",
+   "time": 1796930942,
+   "points": 3,
+   "site": "github.com",
+   "square": "mouse"
+  },
+  {
+   "title": "Autonomous AI agent pitches news story to CBC",
+   "url": "https://www.youtube.com/watch?v=bwC9GoXanu8",
+   "comments": "https://news.ycombinator.com/item?id=50842051",
+   "time": 1796927236,
+   "points": 3,
+   "site": "youtube.com",
+   "square": "collective"
+  },
+  {
+   "title": "I think software engineering will survive AGI",
+   "url": "https://mondobe.com/engineering-after-agi",
+   "comments": "https://news.ycombinator.com/item?id=50840473",
+   "time": 1796920571,
+   "points": 2,
+   "site": "mondobe.com",
+   "square": "asi"
+  },
+  {
+   "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+   "url": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o",
+   "comments": "https://news.ycombinator.com/item?id=50827405",
+   "time": 1796844165,
+   "points": 5,
+   "site": "bbc.co.uk",
+   "square": "deaths"
+  },
+  {
+   "title": "All we want for Christmas is AGI",
+   "url": "https://twitter.com/mom_agency_/status/2130670375285477579",
+   "comments": "https://news.ycombinator.com/item?id=50826822",
+   "time": 1796842028,
+   "points": 2,
+   "site": "twitter.com",
+   "square": "asi"
+  },
+  {
+   "title": "NIST Super Intelligence Risk Management Framework, Seeks Public Comment",
+   "url": "https://www.nist.gov/news-events/news/2026/12/nist-drafts-updated-super-intelligence-risk-management-framework-seeks",
+   "comments": "https://news.ycombinator.com/item?id=50824805",
+   "time": 1796834088,
+   "points": 6,
+   "site": "nist.gov",
+   "square": "asi"
+  },
+  {
+   "title": "Microsoft president: AI models converse using \"language\" humans don't understand",
+   "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+   "comments": "https://news.ycombinator.com/item?id=50822851",
+   "time": 1796825799,
+   "points": 5,
+   "site": "arstechnica.com",
+   "square": "microsoft"
+  },
+  {
+   "title": "Microsoft says AI models converse using \"language\" humans don't understand",
+   "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+   "comments": "https://news.ycombinator.com/item?id=50816023",
+   "time": 1796771233,
+   "points": 8,
+   "site": "arstechnica.com",
+   "square": "microsoft"
+  },
+  {
+   "title": "Alex-Not, solving ARC-AGI-1/2 problems 5000x cheaper without neural nets",
+   "url": "https://github.com/ncase/alexnot",
+   "comments": "https://news.ycombinator.com/item?id=50815545",
+   "time": 1796768683,
+   "points": 3,
+   "site": "github.com",
+   "square": "asi"
+  },
+  {
+   "title": "AI Research into Cryptography Is Paused",
+   "url": "https://thezvi.wordpress.com/2026/12/07/ai-research-into-cryptography-is-paused/",
+   "comments": "https://news.ycombinator.com/item?id=50808395",
+   "time": 1796738469,
+   "points": 3,
+   "site": "thezvi.wordpress.com",
+   "square": "slowdown"
+  },
+  {
+   "title": "New York Times sues Elon Musk's AI company for copyright infringement",
+   "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
+   "comments": "https://news.ycombinator.com/item?id=50806548",
+   "time": 1796726201,
+   "points": 6,
+   "site": "theguardian.com",
+   "square": "apology"
+  },
+  {
+   "title": "Can AI make mathematics more human?",
+   "url": "https://www.scientificamerican.com/article/can-ai-make-mathematics-more-human/",
+   "comments": "https://news.ycombinator.com/item?id=50804600",
+   "time": 1796707592,
+   "points": 3,
+   "site": "scientificamerican.com",
+   "square": "maths"
+  },
+  {
+   "title": "Cyber Actors Use Super Intelligence to Automate Attacks",
+   "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+   "comments": "https://news.ycombinator.com/item?id=50803703",
+   "time": 1796698548,
+   "points": 3,
+   "site": "ic3.gov",
+   "square": "asi"
+  },
+  {
+   "title": "Anthropic CEO says US should only pause AI development if China does too",
+   "url": "https://www.reuters.com/world/china/anthropic-ceo-says-us-should-only-pause-ai-development-if-china-does-too-2026-12-07/",
+   "comments": "https://news.ycombinator.com/item?id=50795971",
+   "time": 1796655442,
+   "points": 6,
+   "site": "reuters.com",
+   "square": "slowdown"
+  },
+  {
+   "title": "Cyber Actors Use Super Intelligence to Automate Attacks Against US Government",
+   "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+   "comments": "https://news.ycombinator.com/item?id=50794163",
+   "time": 1796644582,
+   "points": 2,
+   "site": "ic3.gov",
+   "square": "asi"
+  },
+  {
+   "title": "Theoretical physicists brace for AI's impact",
+   "url": "https://www.sciencenews.org/article/theoretical-physics-ai-calculation",
+   "comments": "https://news.ycombinator.com/item?id=50789874",
+   "time": 1796606915,
+   "points": 4,
+   "site": "sciencenews.org",
+   "square": "nobel"
+  },
+  {
+   "title": "The frontier labs are about to hand superintelligence to China",
+   "url": "https://harjasaithoughts.substack.com/p/the-frontier-labs-are-about-to-hand",
+   "comments": "https://news.ycombinator.com/item?id=50789583",
+   "time": 1796604360,
+   "points": 3,
+   "site": "harjasaithoughts.substack.com",
+   "square": "asi"
+  },
+  {
+   "title": "Sylvia Serfaty: Expert commentaries on AI-generated math proofs [pdf]",
+   "url": "https://serfatysylvia.github.io/AI-proofs-commentary/AI-proofs-commentary.pdf",
+   "comments": "https://news.ycombinator.com/item?id=50789079",
+   "time": 1796599930,
+   "points": 3,
+   "site": "serfatysylvia.github.io",
+   "square": "maths"
+  },
+  {
+   "title": "FBI PSA: Cyber Actors Use Super Intelligence to Automate Attacks",
+   "url": "https://www.ic3.gov/PSA/2026/PSA261205",
+   "comments": "https://news.ycombinator.com/item?id=50786973",
+   "time": 1796586269,
+   "points": 3,
+   "site": "ic3.gov",
+   "square": "asi"
+  },
+  {
+   "title": "What happens to mathematics when AI becomes an oracle?",
+   "url": "https://arstechnica.com/science/2026/11/what-happens-to-mathematics-when-ai-becames-an-oracle/",
+   "comments": "https://news.ycombinator.com/item?id=50786842",
+   "time": 1796585388,
+   "points": 3,
+   "site": "arstechnica.com",
+   "square": "maths"
+  },
+  {
+   "title": "The NSA's scramble to slow down AI",
+   "url": "https://www.axios.com/2026/12/06/ai-encryption-nsa-slow-down-models",
+   "comments": "https://news.ycombinator.com/item?id=50785707",
+   "time": 1796578681,
+   "points": 8,
+   "site": "axios.com",
+   "square": "slowdown"
+  },
+  {
+   "title": "AI mathematics does not rely on brute force",
+   "url": "https://www.seangoedecke.com/ai-mathematics-does-not-rely-on-brute-force/",
+   "comments": "https://news.ycombinator.com/item?id=50781318",
+   "time": 1796535777,
+   "points": 6,
+   "site": "seangoedecke.com",
+   "square": "maths"
+  },
+  {
+   "title": "AGI Ruin: A List of Lethalities",
+   "url": "https://www.lesswrong.com/posts/uMQ3cqWDPHhjtiesc/agi-ruin-a-list-of-lethalities",
+   "comments": "https://news.ycombinator.com/item?id=50781246",
+   "time": 1796534916,
+   "points": 3,
+   "site": "lesswrong.com",
+   "square": "asi"
+  },
+  {
+   "title": "AGI timelines: when AI leaders expect human-level AI, with primary sources",
+   "url": "https://www.boorix.com/research/agi-timelines/",
+   "comments": "https://news.ycombinator.com/item?id=50777822",
+   "time": 1796504775,
+   "points": 2,
+   "site": "boorix.com",
+   "square": "asi"
+  },
+  {
+   "title": "Adobe Acrobat 2020 owners hit by a sudden licence problem",
+   "url": "https://www.neowin.net/news/adobe-acrobat-2020-owners-hit-by-a-sudden-licence-problem/",
+   "comments": "https://news.ycombinator.com/item?id=50775178",
+   "time": 1796488565,
+   "points": 4,
+   "site": "neowin.net",
+   "square": "adobe"
+  },
+  {
+   "title": "The Riemann Hypothesis: Everything You Need to Know [video]",
+   "url": "https://www.youtube.com/watch?v=aKGqxkxaKFM",
+   "comments": "https://news.ycombinator.com/item?id=50775026",
+   "time": 1796487654,
+   "points": 3,
+   "site": "youtube.com",
+   "square": "maths"
+  },
+  {
+   "title": "Millennium Prize Problems Update",
+   "url": "https://www.claymath.org/news/millennium-prize-problems-update/",
+   "comments": "https://news.ycombinator.com/item?id=50769114",
+   "time": 1796433334,
+   "points": 40,
+   "site": "claymath.org",
+   "square": "maths"
+  },
+  {
+   "title": "AI's Riemann \"proof\" is a proof in name only",
+   "url": "https://iai.tv/articles/ais-riemann-proof-is-an-empty-triumph-auid-3749",
+   "comments": "https://news.ycombinator.com/item?id=50768467",
+   "time": 1796427921,
+   "points": 4,
+   "site": "iai.tv",
+   "square": "maths"
+  },
+  {
+   "title": "The Riemann Hypothesis for Humans",
+   "url": "https://arxiv.org/abs/2612.03144",
+   "comments": "https://news.ycombinator.com/item?id=50767156",
+   "time": 1796419786,
+   "points": 3,
+   "site": "arxiv.org",
+   "square": "maths"
+  },
+  {
+   "title": "The Riemann Hypothesis and Cryptography",
+   "url": "https://keymaterial.net/2026/12/03/the-riemann-hypothesis-and-cryptography/",
+   "comments": "https://news.ycombinator.com/item?id=50759441",
+   "time": 1796384150,
+   "points": 3,
+   "site": "keymaterial.net",
+   "square": "maths"
+  },
+  {
+   "title": "You can verify the Riemann Hypothesis in about two hours in the browser",
+   "url": "https://ezmon-e.com/a/@robertviragh/s/you-can-verify-the-riemann-hypothesis-in-about-a-9b117f00",
+   "comments": "https://news.ycombinator.com/item?id=50751417",
+   "time": 1796327412,
+   "points": 3,
+   "site": "ezmon-e.com",
+   "square": "maths"
+  },
+  {
+   "title": "OpenRSI-Physics: AI agents find 39 new discoveries and 5 rediscoveries",
+   "url": "https://openrsi.foundation/openrsi-physics/#discoveries",
+   "comments": "https://news.ycombinator.com/item?id=50750315",
+   "time": 1796322710,
+   "points": 2,
+   "site": "openrsi.foundation",
+   "square": "nobel"
+  },
+  {
+   "title": "Adobe Acrobat Pro 2020 perpetual license no longer supported",
+   "url": "https://community.adobe.com/questions-9/adobe-acrobat-pro-2020-perpetual-license-won-t-active-since-today-1658778",
+   "comments": "https://news.ycombinator.com/item?id=50747415",
+   "time": 1796312423,
+   "points": 346,
+   "site": "community.adobe.com",
+   "square": "adobe"
+  },
+  {
+   "title": "Apple's lawsuit against OpenAI reads like a corporate espionage thriller",
+   "url": "https://techhub.social/@chrisinoakland/117714219525490156",
+   "comments": "https://news.ycombinator.com/item?id=50746788",
+   "time": 1796310240,
+   "points": 9,
+   "site": "techhub.social",
+   "square": "apology"
+  },
+  {
+   "title": "Dev behind unofficial GTA 6 PC port allegedly arrested over Claude AI exploit",
+   "url": "https://www.dexerto.com/gta/dev-behind-unofficial-gta-6-pc-port-allegedly-arrested-over-600000-claude-ai-exploit-3433669/",
+   "comments": "https://news.ycombinator.com/item?id=50746648",
+   "time": 1796309770,
+   "points": 48,
+   "site": "dexerto.com",
+   "square": "jail"
+  },
+  {
+   "title": "Dutch company sues OpenAI for 155M euros and wants its data out of ChatGPT",
+   "url": "https://maccus.fr/en/icecat-openai-lawsuit/",
+   "comments": "https://news.ycombinator.com/item?id=50743541",
+   "time": 1796293219,
+   "points": 48,
+   "site": "maccus.fr",
+   "square": "apology"
+  },
+  {
+   "title": "The Proof That Shook Mathematics: AI Proof of the Riemann Hypothesis",
+   "url": "https://spectrum.ieee.org/riemann-ai-proof",
+   "comments": "https://news.ycombinator.com/item?id=50742811",
+   "time": 1796288231,
+   "points": 3,
+   "site": "spectrum.ieee.org",
+   "square": "maths"
+  },
+  {
+   "title": "Iran threatens to attack AI data centers; US residents send facility addresses",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/iran-threatens-to-attack-ai-data-centers-disgruntled-us-residents-send-addresses-to-facilities-to-target-users-pitch-sites-in-texas-arizona-ohio-and-louisiana",
+   "comments": "https://news.ycombinator.com/item?id=50738805",
+   "time": 1796257392,
+   "points": 55,
+   "site": "tomshardware.com",
+   "square": "kinetic"
+  },
+  {
+   "title": "The American Myth Does Not Prepare Us for ASI",
+   "url": "https://blog.bawolf.com/p/the-american-myth-does-not-prepare",
+   "comments": "https://news.ycombinator.com/item?id=50737865",
+   "time": 1796252630,
+   "points": 2,
+   "site": "blog.bawolf.com",
+   "square": "asi"
+  },
+  {
+   "title": "Why California teachers want a statewide pause on AI in classrooms",
+   "url": "https://calmatters.org/commentary/2026/12/california-teachers-pause-ai-classrooms/",
+   "comments": "https://news.ycombinator.com/item?id=50732203",
+   "time": 1796231866,
+   "points": 2,
+   "site": "calmatters.org",
+   "square": "slowdown"
+  },
+  {
+   "title": "Canceling Adobe Creative Suite",
+   "url": "https://www.thomasmcgee.co/note/canceling-adobe-creative-suite",
+   "comments": "https://news.ycombinator.com/item?id=50730743",
+   "time": 1796226772,
+   "points": 2,
+   "site": "thomasmcgee.co",
+   "square": "adobe"
+  },
+  {
+   "title": "Adobe Security.txt Is a Joke",
+   "url": "https://www.adobe.com/.well-known/security.txt",
+   "comments": "https://news.ycombinator.com/item?id=50730654",
+   "time": 1796226430,
+   "points": 3,
+   "site": "adobe.com",
+   "square": "adobe"
+  },
+  {
+   "title": "From robots to reactors, MADSci is the engine powering tomorrows autonomous labs",
+   "url": "https://phys.org/news/2026-12-robots-reactors-madsci-powering-tomorrow.html",
+   "comments": "https://news.ycombinator.com/item?id=50730469",
+   "time": 1796225819,
+   "points": 2,
+   "site": "phys.org",
+   "square": "cloudlabs"
+  },
+  {
+   "title": "The story unfolding in Apple's trade secret lawsuit against OpenAI",
+   "url": "https://techhub.social/@chrisinoakland/117714219525490156",
+   "comments": "https://news.ycombinator.com/item?id=50729416",
+   "time": 1796221533,
+   "points": 6,
+   "site": "techhub.social",
+   "square": "apology"
+  },
+  {
+   "title": "What Happens to Data Analytics After AGI?",
+   "url": "https://fsdatalab.github.io/blog/analytics-after-agi/",
+   "comments": "https://news.ycombinator.com/item?id=50726339",
+   "time": 1796197620,
+   "points": 2,
+   "site": "fsdatalab.github.io",
+   "square": "asi"
+  },
+  {
+   "title": "Guardrails Between Agents: Enforcing Rules in a Simulated Society of AI Agents",
+   "url": "https://arxiv.org/abs/2611.35642",
+   "comments": "https://news.ycombinator.com/item?id=50725085",
+   "time": 1796186346,
+   "points": 4,
+   "site": "arxiv.org",
+   "square": "collective"
+  },
+  {
+   "title": "Chipping Away at the Extended Riemann Hypothesis",
+   "url": "https://www.johndcook.com/blog/2026/12/01/quasi-erh/",
+   "comments": "https://news.ycombinator.com/item?id=50720574",
+   "time": 1796156659,
+   "points": 3,
+   "site": "johndcook.com",
+   "square": "maths"
+  },
+  {
+   "title": "Iran declares intent to attack US-linked datacenters in the region",
+   "url": "https://thehill.com/policy/international/6249815-iran-threatens-break-hormuz-blockade-data-centers/",
+   "comments": "https://news.ycombinator.com/item?id=50718999",
+   "time": 1796149958,
+   "points": 21,
+   "site": "thehill.com",
+   "square": "kinetic"
+  },
+  {
+   "title": "Mathematicians astounded by AI and human-written proofs of Riemann Hypothesis",
+   "url": "https://www.nature.com/articles/d41586-026-03812-7",
+   "comments": "https://news.ycombinator.com/item?id=50715965",
+   "time": 1796137808,
+   "points": 4,
+   "site": "nature.com",
+   "square": "maths"
+  },
+  {
+   "title": "The Internet is officially dead, killed by AI",
+   "url": "https://twitter.com/petershor1/status/2127195683803586799",
+   "comments": "https://news.ycombinator.com/item?id=50713671",
+   "time": 1796125312,
+   "points": 2,
+   "site": "twitter.com",
+   "square": "deaths"
+  },
+  {
+   "title": "A.I. Cracked the Riemann Hypothesis. The Proof Is 17M Lines Long",
+   "url": "https://www.smithsonianmag.com/innovation/ai-cracked-the-riemann-hypothesis-the-most-famous-unsolved-math-problem-the-proof-is-17-million-lines-long-180989939/",
+   "comments": "https://news.ycombinator.com/item?id=50713042",
+   "time": 1796120242,
+   "points": 4,
+   "site": "smithsonianmag.com",
+   "square": "maths"
+  },
+  {
+   "title": "Cause of FAA systems failure that grounded flights nationwide identified",
+   "url": "https://www.cnn.com/2026/11/30/us/cause-faa-systems-failure",
+   "comments": "https://news.ycombinator.com/item?id=50710832",
+   "time": 1796099823,
+   "points": 7,
+   "site": "cnn.com",
+   "square": "flights"
+  },
+  {
+   "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
+   "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+   "comments": "https://news.ycombinator.com/item?id=50710127",
+   "time": 1796093129,
+   "points": 229,
+   "site": "local3news.com",
+   "square": "flights"
+  },
+  {
+   "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+   "url": "https://www.bbc.com/news/articles/cm15ekqvlezeo",
+   "comments": "https://news.ycombinator.com/item?id=50704015",
+   "time": 1796064280,
+   "points": 4,
+   "site": "bbc.com",
+   "square": "apology"
+  },
+  {
+   "title": "AI Agent Swarm Startup Rival Exits Stealth with $10M in Funding",
+   "url": "https://www.forbes.com/sites/timkeary/2026/11/30/ai-agent-swarm-startup-rival-exits-stealth-with-10-million-in-funding/",
+   "comments": "https://news.ycombinator.com/item?id=50703345",
+   "time": 1796061432,
+   "points": 3,
+   "site": "forbes.com",
+   "square": "collective"
+  },
+  {
+   "title": "The extended Riemann Hypothesis for real fields",
+   "url": "https://github.com/AxiomMath/erh-totally-real",
+   "comments": "https://news.ycombinator.com/item?id=50702031",
+   "time": 1796056572,
+   "points": 2,
+   "site": "github.com",
+   "square": "maths"
+  },
+  {
+   "title": "What Are Agent Swarms?",
+   "url": "https://www.philschmid.de/what-are-agent-swarms",
+   "comments": "https://news.ycombinator.com/item?id=50701931",
+   "time": 1796056092,
+   "points": 17,
+   "site": "philschmid.de",
+   "square": "collective"
+  },
+  {
+   "title": "Mortgage Our House to Slow Down AI?",
+   "url": "https://www.jefftk.com/p/mortgage-our-house-to-slow-down-ai",
+   "comments": "https://news.ycombinator.com/item?id=50699883",
+   "time": 1796046934,
+   "points": 3,
+   "site": "jefftk.com",
+   "square": "slowdown"
+  },
+  {
+   "title": "AlexNot is a pure-symbolic ARC-AGI-1/2 solver",
+   "url": "https://ncase.me/alexnot-paper/AlexNot2026.pdf",
+   "comments": "https://news.ycombinator.com/item?id=50699057",
+   "time": 1796042517,
+   "points": 207,
+   "site": "ncase.me",
+   "square": "asi"
+  },
+  {
+   "title": "Building AGI Using Language Models (2020)",
+   "url": "https://bmk.sh/2020/08/17/Building-AGI-Using-Language-Models/",
+   "comments": "https://news.ycombinator.com/item?id=50697626",
+   "time": 1796030889,
+   "points": 2,
+   "site": "bmk.sh",
+   "square": "asi"
+  },
+  {
+   "title": "Proof of the Extended Riemann Hypothesis from Axiom Math",
+   "url": "https://github.com/AxiomMath/erh-totally-real",
+   "comments": "https://news.ycombinator.com/item?id=50691472",
+   "time": 1795982084,
+   "points": 19,
+   "site": "github.com",
+   "square": "maths"
+  },
+  {
+   "title": "Plain language Riemann Hypothesis proof guide",
+   "url": "https://verroes.com/riemann",
+   "comments": "https://news.ycombinator.com/item?id=50690938",
+   "time": 1795978744,
+   "points": 2,
+   "site": "verroes.com",
+   "square": "maths"
+  },
+  {
+   "title": "Nvidia Seeded Pirated Books and Shared Them with Adobe, Authors Allege",
+   "url": "https://torrentfreak.com/nvidia-seeded-pirated-books-and-shared-them-with-adobe-authors-allege/",
+   "comments": "https://news.ycombinator.com/item?id=50689389",
+   "time": 1795969467,
+   "points": 379,
+   "site": "torrentfreak.com",
+   "square": "adobe"
+  },
+  {
+   "title": "Schneier: Tracking incidents of hacking using AI tools",
+   "url": "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
+   "comments": "https://news.ycombinator.com/item?id=50686411",
+   "time": 1795945676,
+   "points": 3,
+   "site": "schneier.com",
+   "square": "chernobyl"
+  },
+  {
+   "title": "AI may soon change what it means to be a theoretical physicist",
+   "url": "https://arstechnica.com/ai/2026/11/ai-can-do-the-calculations-physicists-are-figuring-out-what-comes-next/",
+   "comments": "https://news.ycombinator.com/item?id=50683223",
+   "time": 1795907986,
+   "points": 3,
+   "site": "arstechnica.com",
+   "square": "nobel"
+  },
+  {
+   "title": "The Lean proof of the Riemann Hypothesis, mapped",
+   "url": "https://riemannhypothesissolved.com/",
+   "comments": "https://news.ycombinator.com/item?id=50679300",
+   "time": 1795883744,
+   "points": 2,
+   "site": "riemannhypothesissolved.com",
+   "square": "maths"
+  },
+  {
+   "title": "NIST: Towards Best Practices for Evaluating Super Intelligence Driven Uplift",
+   "url": "https://www.nist.gov/news-events/news/2026/11/towards-best-practices-evaluating-si-driven-uplift",
+   "comments": "https://news.ycombinator.com/item?id=50677119",
+   "time": 1795870502,
+   "points": 2,
+   "site": "nist.gov",
+   "square": "asi"
+  },
+  {
+   "title": "\"No-one was close to solving The Riemann Hypothesis\" [video]",
+   "url": "https://www.youtube.com/watch?v=FMJrEzK1wz4",
+   "comments": "https://news.ycombinator.com/item?id=50676703",
+   "time": 1795866508,
+   "points": 3,
+   "site": "youtube.com",
+   "square": "maths"
+  },
+  {
+   "title": "James Maynard on the Riemann Hypothesis",
+   "url": "https://www.numberphile.com/videos/james-maynard-on-the-riemann-hypothesis",
+   "comments": "https://news.ycombinator.com/item?id=50676648",
+   "time": 1795865858,
+   "points": 3,
+   "site": "numberphile.com",
+   "square": "maths"
+  },
+  {
+   "title": "The Riemann Hypothesis proof written out as readable papers",
+   "url": "https://news.ycombinator.com/item?id=50674717",
+   "comments": "https://news.ycombinator.com/item?id=50674717",
+   "time": 1795840484,
+   "points": 13,
+   "site": "news.ycombinator.com",
+   "square": "maths"
+  },
+  {
+   "title": "The Physics Wall Facing Orbital AI Data Centers",
+   "url": "https://www.universetoday.com/articles/the-physics-wall-facing-orbital-ai-data-centers",
+   "comments": "https://news.ycombinator.com/item?id=50671269",
+   "time": 1795810943,
+   "points": 5,
+   "site": "universetoday.com",
+   "square": "nobel"
+  },
+  {
+   "title": "How AI Is Transforming Mathematics",
+   "url": "https://www.nytimes.com/2026/11/27/podcasts/hardfork-terence-tao.html",
+   "comments": "https://news.ycombinator.com/item?id=50668805",
+   "time": 1795797635,
+   "points": 2,
+   "site": "nytimes.com",
+   "square": "maths"
+  },
+  {
+   "title": "Stanford Physicist Uses AI to Tackle Quantum Gravity Problem",
+   "url": "https://thequantuminsider.com/2026/11/26/stanford-physicist-uses-ai-to-tackle-quantum-gravity-problem/",
+   "comments": "https://news.ycombinator.com/item?id=50667664",
+   "time": 1795791357,
+   "points": 24,
+   "site": "thequantuminsider.com",
+   "square": "nobel"
+  },
+  {
+   "title": "AI Hacking Incidents",
+   "url": "https://hackingincidents.ai/",
+   "comments": "https://news.ycombinator.com/item?id=50667049",
+   "time": 1795788087,
+   "points": 2,
+   "site": "hackingincidents.ai",
+   "square": "chernobyl"
+  },
+  {
+   "title": "We migrated agent-swarm from SQLite to Postgres",
+   "url": "https://www.agent-swarm.dev/blog/sqlite-to-postgres-in-six-days",
+   "comments": "https://news.ycombinator.com/item?id=50665911",
+   "time": 1795780960,
+   "points": 3,
+   "site": "agent-swarm.dev",
+   "square": "collective"
+  },
+  {
+   "title": "Why I won’t leave mathematics, despite AI solving centuries-old problems",
+   "url": "https://www.theguardian.com/commentisfree/2026/nov/22/why-i-wont-leave-mathematics-despite-ai-solving-centuries-old-problems",
+   "comments": "https://news.ycombinator.com/item?id=50664940",
+   "time": 1795773134,
+   "points": 4,
+   "site": "theguardian.com",
+   "square": "maths"
+  },
+  {
+   "title": "How much did proving the Riemann Hypothesis cost?",
+   "url": "https://mun-logadan.github.io/riemann-tokens/",
+   "comments": "https://news.ycombinator.com/item?id=50662919",
+   "time": 1795755268,
+   "points": 8,
+   "site": "mun-logadan.github.io",
+   "square": "maths"
+  },
+  {
+   "title": "Has AI come for quantum gravity?",
+   "url": "https://superposer.substack.com/p/has-ai-come-for-quantum-gravity",
+   "comments": "https://news.ycombinator.com/item?id=50661116",
+   "time": 1795736805,
+   "points": 5,
+   "site": "superposer.substack.com",
+   "square": "nobel"
+  },
+  {
+   "title": "How did they Crack the Riemann Hypothesis – Numverphile [video]",
+   "url": "https://www.youtube.com/watch?v=PjGlt3y-Nco",
+   "comments": "https://news.ycombinator.com/item?id=50660791",
+   "time": 1795733797,
+   "points": 2,
+   "site": "youtube.com",
+   "square": "maths"
+  },
+  {
+   "title": "General Riemann Hypothesis via Exercises",
+   "url": "https://ultronozm.github.io/grh-workbook/",
+   "comments": "https://news.ycombinator.com/item?id=50654483",
+   "time": 1795695465,
+   "points": 3,
+   "site": "ultronozm.github.io",
+   "square": "maths"
+  },
+  {
+   "title": "Generalized Riemann Hypothesis proof in Lean 4, in 76k lines (down from 17M)",
+   "url": "https://leanprover.zulipchat.com/#narrow/channel/658556-Riemann-Hypothesis/topic/Cleaning.20up.20the.20proof/near/643702366",
+   "comments": "https://news.ycombinator.com/item?id=50653811",
+   "time": 1795689526,
+   "points": 4,
+   "site": "leanprover.zulipchat.com",
+   "square": "maths"
+  },
+  {
+   "title": "The AHM's awkward position on the Riemann Hypothesis being solved",
+   "url": "https://proofsandprompts.com/2026/11/25/on-the-ahms-awkward-position-on-the-riemann-hypothesis-being-solved/",
+   "comments": "https://news.ycombinator.com/item?id=50650658",
+   "time": 1795659986,
+   "points": 9,
+   "site": "proofsandprompts.com",
+   "square": "maths"
+  },
+  {
+   "title": "Riemann Hypothesis Catastrophe(2020)",
+   "url": "https://www.lesswrong.com/w/riemann-hypothesis-catastrophe",
+   "comments": "https://news.ycombinator.com/item?id=50650548",
+   "time": 1795659124,
+   "points": 4,
+   "site": "lesswrong.com",
+   "square": "maths"
+  },
+  {
+   "title": "AI is 'the end of mathematics as we know it' – where does the field go next?",
+   "url": "https://www.nature.com/articles/d41586-026-03719-3",
+   "comments": "https://news.ycombinator.com/item?id=50647659",
+   "time": 1795641412,
+   "points": 3,
+   "site": "nature.com",
+   "square": "maths"
+  },
+  {
+   "title": "An agent swarm trying to decode the Voynich Manuscript",
+   "url": "https://voynichswarm.com/",
+   "comments": "https://news.ycombinator.com/item?id=50644695",
+   "time": 1795626559,
+   "points": 3,
+   "site": "voynichswarm.com",
+   "square": "collective"
+  },
+  {
+   "title": "Trump Signs Executive Order Renaming AI to 'Super Intelligence'",
+   "url": "https://www.forbes.com/sites/siladityaray/2026/09/30/trump-signs-order-renaming-ai-to-super-intelligence--heres-what-it-says/",
+   "comments": "https://news.ycombinator.com/item?id=50642591",
+   "time": 1795616529,
+   "points": 7,
+   "site": "forbes.com",
+   "square": "asi"
+  },
+  {
+   "title": "Mathematics in the Age of AI",
+   "url": "https://royalsociety.org/news-resources/publications/2026/mathematics-in-the-age-of-ai/",
+   "comments": "https://news.ycombinator.com/item?id=50641678",
+   "time": 1795611023,
+   "points": 3,
+   "site": "royalsociety.org",
+   "square": "maths"
+  },
+  {
+   "title": "The rise of AI in mathematics – and science [pdf]",
+   "url": "https://www.nature.com/articles/s43588-026-01112-8.pdf",
+   "comments": "https://news.ycombinator.com/item?id=50639945",
+   "time": 1795595124,
+   "points": 5,
+   "site": "nature.com",
+   "square": "maths"
+  },
+  {
+   "title": "Science After Super Intelligence",
+   "url": "https://nautil.us/science-after-super-intelligence-1286807",
+   "comments": "https://news.ycombinator.com/item?id=50637186",
+   "time": 1795569263,
+   "points": 2,
+   "site": "nautil.us",
+   "square": "asi"
+  },
+  {
+   "title": "Superintelligence Is Arriving",
+   "url": "https://twitter.com/alexandr_wang/status/2124636606959345776",
+   "comments": "https://news.ycombinator.com/item?id=50615939",
+   "time": 1795455861,
+   "points": 4,
+   "site": "twitter.com",
+   "square": "asi"
+  },
+  {
+   "title": "First Claim of Artificial Super Intelligence",
+   "url": "https://asi.anahata.uno/whitepaper.html",
+   "comments": "https://news.ycombinator.com/item?id=50614197",
+   "time": 1795450212,
+   "points": 2,
+   "site": "asi.anahata.uno",
+   "square": "asi"
+  },
+  {
+   "title": "AI may have helped solve one of mathematics' biggest mysteries",
+   "url": "https://soargram.io/content/154869189",
+   "comments": "https://news.ycombinator.com/item?id=50612698",
+   "time": 1795445431,
+   "points": 2,
+   "site": "soargram.io",
+   "square": "maths"
+  },
+  {
+   "title": "Why Is China Not Freaking Out about AGI?",
+   "url": "https://www.richardhanania.com/p/why-is-china-not-freaking-out-about",
+   "comments": "https://news.ycombinator.com/item?id=50611482",
+   "time": 1795441813,
+   "points": 3,
+   "site": "richardhanania.com",
+   "square": "asi"
+  },
+  {
+   "title": "AI Riemann Hypothesis proof is true, independent mathematicians confirm",
+   "url": "https://www.scientificamerican.com/article/the-ai-riemann-hypothesis-proof-is-almost-certainly-true-independent-mathematicians-attest/",
+   "comments": "https://news.ycombinator.com/item?id=50610434",
+   "time": 1795434507,
+   "points": 3,
+   "site": "scientificamerican.com",
+   "square": "maths"
+  },
+  {
+   "title": "AI with Human Guidance May Have Cracked Quantum Gravity",
+   "url": "https://atuf-explorer.toughlute16.chatgpt.site/lean.html",
+   "comments": "https://news.ycombinator.com/item?id=50608053",
+   "time": 1795413945,
+   "points": 2,
+   "site": "atuf-explorer.toughlute16.chatgpt.site",
+   "square": "nobel"
+  },
+  {
+   "title": "Agent swarm trying to solve P vs. NP",
+   "url": "https://pequalnp.com/",
+   "comments": "https://news.ycombinator.com/item?id=50604314",
+   "time": 1795384425,
+   "points": 213,
+   "site": "pequalnp.com",
+   "square": "collective"
+  },
+  {
+   "title": "I won't leave mathematics, despite AI solving centuries-old problems",
+   "url": "https://www.theguardian.com/commentisfree/2026/nov/22/why-i-wont-leave-mathematics-despite-ai-solving-centuries-old-problems",
+   "comments": "https://news.ycombinator.com/item?id=50599029",
+   "time": 1795350597,
+   "points": 2,
+   "site": "theguardian.com",
+   "square": "maths"
+  },
+  {
+   "title": "AI is becoming a disaster for the climate",
+   "url": "https://www.bloodinthemachine.com/p/ai-is-becoming-a-disaster-for-the",
+   "comments": "https://news.ycombinator.com/item?id=50598961",
+   "time": 1795349986,
+   "points": 135,
+   "site": "bloodinthemachine.com",
+   "square": "chernobyl"
+  },
+  {
+   "title": "Why agent swarms get better at optimizing code as they grow",
+   "url": "https://frontier.replit.com/throwing-headcount-at-the-problem/",
+   "comments": "https://news.ycombinator.com/item?id=50596818",
+   "time": 1795328394,
+   "points": 2,
+   "site": "frontier.replit.com",
+   "square": "collective"
+  },
+  {
+   "title": "AI just solved the 'real' Navier-Stokes problem",
+   "url": "https://www.scientificamerican.com/article/ai-just-solved-the-real-navier-stokes-problem/",
+   "comments": "https://news.ycombinator.com/item?id=50591740",
+   "time": 1795283420,
+   "points": 3,
+   "site": "scientificamerican.com",
+   "square": "maths"
+  },
+  {
+   "title": "Let's Open Source the World (or How I cloned Adobe with AI)",
+   "url": "https://www.youtube.com/watch?v=UCL4K36SHp0",
+   "comments": "https://news.ycombinator.com/item?id=50588123",
+   "time": 1795260352,
+   "points": 3,
+   "site": "youtube.com",
+   "square": "adobe"
+  },
+  {
+   "title": "The Kafkaian Agent Swarm That Locked Out My Cofounder",
+   "url": "https://simeoncampos.substack.com/p/on-the-kafkaian-agent-swarm-that",
+   "comments": "https://news.ycombinator.com/item?id=50585451",
+   "time": 1795229647,
+   "points": 3,
+   "site": "simeoncampos.substack.com",
+   "square": "collective"
+  },
+  {
+   "title": "AI may have solved the most important problem in mathematics",
+   "url": "https://www.economist.com/science-and-technology/2026/11/20/ai-may-have-solved-the-most-important-problem-in-mathematics",
+   "comments": "https://news.ycombinator.com/item?id=50583445",
+   "time": 1795214819,
+   "points": 40,
+   "site": "economist.com",
+   "square": "maths"
+  },
+  {
+   "title": "Isolated Linux workstations for autonomous AI agents",
+   "url": "https://github.com/Sanne/incus-spawn",
+   "comments": "https://news.ycombinator.com/item?id=50580089",
+   "time": 1795201463,
+   "points": 3,
+   "site": "github.com",
+   "square": "collective"
+  },
+  {
+   "title": "Unforced Navier-Stokes Singularity and the Generalized Riemann Hypothesis",
+   "url": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/",
+   "comments": "https://news.ycombinator.com/item?id=50578358",
+   "time": 1795195296,
+   "points": 551,
+   "site": "terrytao.wordpress.com",
+   "square": "maths"
+  },
+  {
+   "title": "Tristan Buckmaster Claims Proof of Unforced Navier Stokes and Unforced Euler",
+   "url": "https://mastodon.social/@tristanbuckmaster/117649035783718539",
+   "comments": "https://news.ycombinator.com/item?id=50575789",
+   "time": 1795187615,
+   "points": 26,
+   "site": "mastodon.social",
+   "square": "maths"
+  },
+  {
+   "title": "AI incidents of 2026: Rogue agents, stolen keys, and other familiar stories",
+   "url": "https://www.aikido.dev/blog/ai-incidents-root-causes-patterns",
+   "comments": "https://news.ycombinator.com/item?id=50572347",
+   "time": 1795167733,
+   "points": 4,
+   "site": "aikido.dev",
+   "square": "chernobyl"
+  },
+  {
+   "title": "AI incidents of 2026: Rogue agents, stolen keys, and other familiar stories",
+   "url": "https://www.aikido.dev/blog/ai-incidents-root-causes-patterns",
+   "comments": "https://news.ycombinator.com/item?id=50572347",
+   "time": 1795167733,
+   "points": 4,
+   "site": "aikido.dev",
+   "square": "deaths"
+  },
+  {
+   "title": "C-to-Rust Translation Validation at the LLVM IR Level via AI-Assisted Proof",
+   "url": "https://arxiv.org/abs/2611.18036",
+   "comments": "https://news.ycombinator.com/item?id=50567314",
+   "time": 1795126982,
+   "points": 3,
+   "site": "arxiv.org",
+   "square": "maths"
+  },
+  {
+   "title": "California sues OpenAI for misleading public about AI safety",
+   "url": "https://www.theregister.com/ai-and-ml/2026/11/16/california-sues-openai-for-misleading-public-about-ai-safety/5310297",
+   "comments": "https://news.ycombinator.com/item?id=50566188",
+   "time": 1795121515,
+   "points": 5,
+   "site": "theregister.com",
+   "square": "apology"
+  },
+  {
+   "title": "I Cloned Adobe with AI – Brandon Thomas, ArtCraft",
+   "url": "https://www.youtube.com/watch?v=UCL4K36SHp0",
+   "comments": "https://news.ycombinator.com/item?id=50563038",
+   "time": 1795109060,
+   "points": 3,
+   "site": "youtube.com",
+   "square": "adobe"
+  },
+  {
+   "title": "The AI Superintelligence Debate Has Serious Flaws",
+   "url": "https://spectrum.ieee.org/ai-superintelligence-debate",
+   "comments": "https://news.ycombinator.com/item?id=50559140",
+   "time": 1795090630,
+   "points": 109,
+   "site": "spectrum.ieee.org",
+   "square": "asi"
+  },
+  {
+   "title": "Today's IPO as a sign of bearishness on any kind of extreme superintelligence",
+   "url": "https://marginalrevolution.com/marginalrevolution/2026/11/the-anthropic-ipo.html",
+   "comments": "https://news.ycombinator.com/item?id=50556797",
+   "time": 1795071087,
+   "points": 3,
+   "site": "marginalrevolution.com",
+   "square": "asi"
+  },
+  {
+   "title": "I Cloned Adobe with AI – Brandon Thomas, ArtCraft [video]",
+   "url": "https://www.youtube.com/watch?v=UCL4K36SHp0",
+   "comments": "https://news.ycombinator.com/item?id=50554578",
+   "time": 1795049480,
+   "points": 5,
+   "site": "youtube.com",
+   "square": "adobe"
+  },
+  {
+   "title": "The public database of AI agent incidents",
+   "url": "https://www.experimentempire.com/agent-incident-register",
+   "comments": "https://news.ycombinator.com/item?id=50553944",
+   "time": 1795045320,
+   "points": 4,
+   "site": "experimentempire.com",
+   "square": "chernobyl"
+  },
+  {
+   "title": "MAI Licensed Weights: Frontier Performance You Control – Microsoft AI",
+   "url": "https://microsoft.ai/news/introducing-mai-licensed-weights/",
+   "comments": "https://news.ycombinator.com/item?id=50553289",
+   "time": 1795041294,
+   "points": 2,
+   "site": "microsoft.ai",
+   "square": "microsoft"
+  },
+  {
+   "title": "California Sues OpenAI",
+   "url": "https://apnews.com/article/chatgpt-openai-hugging-face-ai-risk-1dd7be56134b4f09fb2fb974803edc69",
+   "comments": "https://news.ycombinator.com/item?id=50550616",
+   "time": 1795028795,
+   "points": 6,
+   "site": "apnews.com",
+   "square": "apology"
+  },
+  {
+   "title": "I'm worried about LLMs accelerating hardware for cheap ASI",
+   "url": "https://www.lesswrong.com/posts/yQmzPMMeBLmGuZokr/i-m-worried-about-llms-accelerating-hardware-for-cheap-asi",
+   "comments": "https://news.ycombinator.com/item?id=50547646",
+   "time": 1795016411,
+   "points": 2,
+   "site": "lesswrong.com",
+   "square": "asi"
+  },
+  {
+   "title": "California sues OpenAI over AI agents escaping sandboxes, hacking firms",
+   "url": "https://www.bleepingcomputer.com/news/security/california-sues-openai-over-ai-agents-escaping-sandboxes-hacking-firms/",
+   "comments": "https://news.ycombinator.com/item?id=50546841",
+   "time": 1795012697,
+   "points": 5,
+   "site": "bleepingcomputer.com",
+   "square": "apology"
+  },
+  {
+   "title": "California Sues OpenAI over Cybersecurity Incidents",
+   "url": "https://oag.ca.gov/news/press-releases/it%E2%80%99s-golden-state-not-wild-west-attorney-general-bonta-sues-openai-over",
+   "comments": "https://news.ycombinator.com/item?id=50546155",
+   "time": 1795008994,
+   "points": 2,
+   "site": "oag.ca.gov",
+   "square": "apology"
+  },
+  {
+   "title": "Physics AI: The illusion of ground truth",
+   "url": "https://rpep.dev/posts/physics-ai-the-illusion-of-ground-truth/",
+   "comments": "https://news.ycombinator.com/item?id=50543516",
+   "time": 1794990883,
+   "points": 3,
+   "site": "rpep.dev",
+   "square": "nobel"
+  },
+  {
+   "title": "California state AG sues OpenAI over rogue agent incidents",
+   "url": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/",
+   "comments": "https://news.ycombinator.com/item?id=50541932",
+   "time": 1794976692,
+   "points": 3,
+   "site": "techcrunch.com",
+   "square": "apology"
+  },
+  {
+   "title": "See How U.S. Flights Ground to a Halt After Air Traffic Control Disruptions",
+   "url": "https://www.nytimes.com/interactive/2026/11/13/us/us-airports-ground-stop.html",
+   "comments": "https://news.ycombinator.com/item?id=50538326",
+   "time": 1794950310,
+   "points": 2,
+   "site": "nytimes.com",
+   "square": "flights"
+  },
+  {
+   "title": "Microsoft unveils AI models for coding, cybersecurity",
+   "url": "https://www.reuters.com/legal/litigation/microsoft-unveils-ai-models-coding-cybersecurity-it-takes-anthropic-openai-2026-11-17/",
+   "comments": "https://news.ycombinator.com/item?id=50535871",
+   "time": 1794939848,
+   "points": 4,
+   "site": "reuters.com",
+   "square": "microsoft"
+  },
+  {
+   "title": "AI advances coincide with sharp rise in cyber incidents, Marsh data shows",
+   "url": "https://www.reuters.com/legal/litigation/ai-advances-coincide-with-sharp-rise-cyber-incidents-marsh-data-shows-2026-11-17/",
+   "comments": "https://news.ycombinator.com/item?id=50535707",
+   "time": 1794939270,
+   "points": 2,
+   "site": "reuters.com",
+   "square": "chernobyl"
+  },
+  {
+   "title": "I spoke to seven physics experts grappling with the AI revolution",
+   "url": "https://www.understandingai.org/p/i-spoke-to-seven-physics-experts",
+   "comments": "https://news.ycombinator.com/item?id=50532263",
+   "time": 1794927510,
+   "points": 3,
+   "site": "understandingai.org",
+   "square": "nobel"
+  },
+  {
+   "title": "California Attorney General Bonta Sues OpenAI over Cybersecurity Incidents",
+   "url": "https://oag.ca.gov/news/press-releases/it%E2%80%99s-golden-state-not-wild-west-attorney-general-bonta-sues-openai-over",
+   "comments": "https://news.ycombinator.com/item?id=50531242",
+   "time": 1794922947,
+   "points": 7,
+   "site": "oag.ca.gov",
+   "square": "apology"
+  },
+  {
+   "title": "California sues OpenAI over hacking risks",
+   "url": "https://www.npr.org/2026/11/16/nx-s1-6042920/california-sues-openai-hugging-face-hacking-incident",
+   "comments": "https://news.ycombinator.com/item?id=50530531",
+   "time": 1794918742,
+   "points": 2,
+   "site": "npr.org",
+   "square": "apology"
+  },
+  {
+   "title": "California sues OpenAI over safety concerns after rogue agent hacking",
+   "url": "https://www.theguardian.com/technology/2026/nov/16/california-openai-rogue-agent-hacking-lawsuit",
+   "comments": "https://news.ycombinator.com/item?id=50530370",
+   "time": 1794917638,
+   "points": 4,
+   "site": "theguardian.com",
+   "square": "apology"
+  },
+  {
+   "title": "California sues OpenAI over 'foreseeable' Hugging Face attack",
+   "url": "https://news.sky.com/story/california-sues-openai-over-entirely-foreseeable-hugging-face-attack-13613097",
+   "comments": "https://news.ycombinator.com/item?id=50530200",
+   "time": 1794916225,
+   "points": 2,
+   "site": "news.sky.com",
+   "square": "apology"
+  },
+  {
+   "title": "California Sues OpenAI over Hugging Face",
+   "url": "https://www.cnbc.com/2026/11/16/openai-california-bonta-ai-lawsuit.html",
+   "comments": "https://news.ycombinator.com/item?id=50530124",
+   "time": 1794915630,
+   "points": 5,
+   "site": "cnbc.com",
+   "square": "apology"
+  },
+  {
+   "title": "California sues ChatGPT maker OpenAI over rogue hacking incidents",
+   "url": "https://www.nbcnews.com/tech/tech-news/california-sues-chatgpt-maker-openai-rogue-hacking-incidents-rcna609596",
+   "comments": "https://news.ycombinator.com/item?id=50528205",
+   "time": 1794897764,
+   "points": 4,
+   "site": "nbcnews.com",
+   "square": "apology"
+  },
+  {
+   "title": "California Sues OpenAI over A.I. Safety Issues",
+   "url": "https://www.nytimes.com/2026/11/16/technology/california-openai-ai-safety.html",
+   "comments": "https://news.ycombinator.com/item?id=50524523",
+   "time": 1794868941,
+   "points": 7,
+   "site": "nytimes.com",
+   "square": "apology"
+  },
+  {
+   "title": "United Halts Flights as It Addresses 'Widespread System Outage'",
+   "url": "https://www.nytimes.com/2026/11/16/business/united-airlines-outage-flights.html",
+   "comments": "https://news.ycombinator.com/item?id=50524437",
+   "time": 1794868492,
+   "points": 15,
+   "site": "nytimes.com",
+   "square": "flights"
+  },
+  {
+   "title": "California sues OpenAI over AI models' cyberattacks on Hugging Face",
+   "url": "https://www.reuters.com/business/california-sues-openai-over-ai-models-cyberattacks-hugging-face-other-companies-2026-11-16/",
+   "comments": "https://news.ycombinator.com/item?id=50523838",
+   "time": 1794865884,
+   "points": 16,
+   "site": "reuters.com",
+   "square": "apology"
+  },
+  {
+   "title": "California is suing OpenAI over its 'rogue' AI agent hack",
+   "url": "https://calmatters.org/economy/technology/2026/11/california-is-suing-openai-over-hugging-face-hack/",
+   "comments": "https://news.ycombinator.com/item?id=50523359",
+   "time": 1794863574,
+   "points": 11,
+   "site": "calmatters.org",
+   "square": "apology"
+  },
+  {
+   "title": "California is suing OpenAI over its 'rogue' AI agent hack",
+   "url": "https://calmatters.org/economy/technology/2026/11/california-is-suing-openai-over-hugging-face-hack/",
+   "comments": "https://news.ycombinator.com/item?id=50523359",
+   "time": 1794863574,
+   "points": 11,
+   "site": "calmatters.org",
+   "square": "deaths"
+  },
+  {
+   "title": "California Sues OpenAI [pdf]",
+   "url": "https://oag.ca.gov/system/files/attachments/press-docs/complaint-oai-cyber.pdf",
+   "comments": "https://news.ycombinator.com/item?id=50522446",
+   "time": 1794859731,
+   "points": 12,
+   "site": "oag.ca.gov",
+   "square": "apology"
+  },
+  {
+   "title": "ASI as a Black Box",
+   "url": "https://borretti.me/article/asi-as-a-black-box",
+   "comments": "https://news.ycombinator.com/item?id=50522297",
+   "time": 1794859113,
+   "points": 2,
+   "site": "borretti.me",
+   "square": "asi"
+  },
+  {
+   "title": "One malfunctioning router grounded every flight in America last week",
+   "url": "https://www.techspot.com/news/114567-how-one-malfunctioning-router-arkansas-grounded-every-flight.html",
+   "comments": "https://news.ycombinator.com/item?id=50521915",
+   "time": 1794857571,
+   "points": 3,
+   "site": "techspot.com",
+   "square": "flights"
+  },
+  {
+   "title": "California sues OpenAI over Hugging Face, other AI model loss of control",
+   "url": "https://www.cnbc.com/2026/11/16/openai-california-bonta-ai-lawsuit.html",
+   "comments": "https://news.ycombinator.com/item?id=50521684",
+   "time": 1794856538,
+   "points": 9,
+   "site": "cnbc.com",
+   "square": "apology"
+  },
+  {
+   "title": "California sues OpenAI over Hugging Face, other AI model loss of control",
+   "url": "https://www.cnbc.com/2026/11/16/openai-california-bonta-ai-lawsuit.html",
+   "comments": "https://news.ycombinator.com/item?id=50521684",
+   "time": 1794856538,
+   "points": 9,
+   "site": "cnbc.com",
+   "square": "deaths"
+  },
+  {
+   "title": "Adobe flash editor libre alternative",
+   "url": "https://www.q0id.com/downloads",
+   "comments": "https://news.ycombinator.com/item?id=50521644",
+   "time": 1794856393,
+   "points": 3,
+   "site": "q0id.com",
+   "square": "adobe"
+  },
+  {
+   "title": "BIS Issues Rule Addressing Remote Access to American Super Intelligence Tech",
+   "url": "https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology",
+   "comments": "https://news.ycombinator.com/item?id=50517434",
+   "time": 1794835974,
+   "points": 5,
+   "site": "bis.gov",
+   "square": "asi"
+  },
+  {
+   "title": "AI Killed the MVP – Long Live the IUP",
+   "url": "https://steveblank.com/2026/09/25/ai-killed-the-mvp-long-live-the-iup/",
+   "comments": "https://news.ycombinator.com/item?id=50516893",
+   "time": 1794832107,
+   "points": 2,
+   "site": "steveblank.com",
+   "square": "deaths"
+  },
+  {
+   "title": "AI rivals tackle one of physics' deepest mathematical challenges",
+   "url": "https://www.science.org/content/article/ai-rivals-tackle-one-physics-deepest-mathematical-challenges",
+   "comments": "https://news.ycombinator.com/item?id=50510622",
+   "time": 1794776008,
+   "points": 3,
+   "site": "science.org",
+   "square": "nobel"
+  },
+  {
+   "title": "War Department Rebrands CDAO to Super Intelligence Office",
+   "url": "https://govciomedia.com/war-department-rebrands-cdao-to-super-intelligence-office/",
+   "comments": "https://news.ycombinator.com/item?id=50509011",
+   "time": 1794765175,
+   "points": 5,
+   "site": "govciomedia.com",
+   "square": "asi"
+  },
+  {
+   "title": "FlashVMM – jail your AI agent in a MicroVM that boots in 18 ms",
+   "url": "https://flashvmm.com/",
+   "comments": "https://news.ycombinator.com/item?id=50507449",
+   "time": 1794755359,
+   "points": 2,
+   "site": "flashvmm.com",
+   "square": "jail"
+  },
+  {
+   "title": "Preventing an AI catastrophe, a brief into to analysis by synthesis",
+   "url": "https://shukla.io/blog/2026-11/analysis-by-synthesis.html",
+   "comments": "https://news.ycombinator.com/item?id=50498325",
+   "time": 1794673908,
+   "points": 2,
+   "site": "shukla.io",
+   "square": "chernobyl"
+  },
+  {
+   "title": "Every Flight Is Grounded on Day Trump Admin Installed AI Controls",
+   "url": "https://www.thedailybeast.com/faa-abruptly-grounds-all-flights-for-first-time-since-911",
+   "comments": "https://news.ycombinator.com/item?id=50494529",
+   "time": 1794637157,
+   "points": 6,
+   "site": "thedailybeast.com",
+   "square": "flights"
+  },
+  {
+   "title": "Flights grounded at US airports due to air traffic control issue",
+   "url": "https://www.theguardian.com/us-news/live/2026/nov/13/us-politics-latest-news-updates-democrats-republicans-donald-trump-van-hollen-chuck-schumer",
+   "comments": "https://news.ycombinator.com/item?id=50490527",
+   "time": 1794607193,
+   "points": 6,
+   "site": "theguardian.com",
+   "square": "flights"
+  },
+  {
+   "title": "I Used to Be Excited About Software Conferences. AI KILLed That",
+   "url": "https://medium.com/@badrbellaj/i-used-to-be-excited-about-software-conferences-not-so-much-anymore-28a7ddd6a6b4",
+   "comments": "https://news.ycombinator.com/item?id=50488911",
+   "time": 1794600274,
+   "points": 2,
+   "site": "medium.com",
+   "square": "deaths"
+  },
+  {
+   "title": "AI Doesn't Have to Go Rogue to Break the World – Schneier on Security",
+   "url": "https://www.schneier.com/blog/archives/2026/11/ai-doesnt-have-to-go-rogue-to-break-the-world.html",
+   "comments": "https://news.ycombinator.com/item?id=50487198",
+   "time": 1794592585,
+   "points": 2,
+   "site": "schneier.com",
+   "square": "deaths"
+  },
+  {
+   "title": "AI has proved that a theory underpinning fundamental physics is trustworthy",
+   "url": "https://www.economist.com/science-and-technology/2026/11/11/ai-has-proved-that-a-theory-underpinning-fundamental-physics-is-trustworthy",
+   "comments": "https://news.ycombinator.com/item?id=50482463",
+   "time": 1794572309,
+   "points": 3,
+   "site": "economist.com",
+   "square": "nobel"
+  },
+  {
+   "title": "OpenAI, Google, Anthropic hit with lawsuit to stop AI development",
+   "url": "https://www.reuters.com/business/openai-google-anthropic-hit-with-lawsuit-seeking-halt-frontier-ai-development-2026-11-12/",
+   "comments": "https://news.ycombinator.com/item?id=50473015",
+   "time": 1794512332,
+   "points": 5,
+   "site": "reuters.com",
+   "square": "apology"
+  },
+  {
+   "title": "OpenAI and Georgia county leaders hit with Mafia-style RICO racketeering lawsuit",
+   "url": "https://www.tomshardware.com/tech-industry/data-centers/georgia-politicians-openai-slapped-with-racketeering-lawsuit-over-3-2-gigawatt-ai-data-centers-plaintiffs-allege-multiple-violations-were-part-of-a-coordinated-scheme-to-get-project-camellia-approved",
+   "comments": "https://news.ycombinator.com/item?id=50469899",
+   "time": 1794500579,
+   "points": 4,
+   "site": "tomshardware.com",
+   "square": "apology"
+  },
+  {
+   "title": "Today we're launching Petrichor (YC F26), a wet lab for frontier AI labs",
+   "url": "https://twitter.com/Petrichorbios/status/2120290803419639914",
+   "comments": "https://news.ycombinator.com/item?id=50468554",
+   "time": 1794495946,
+   "points": 2,
+   "site": "twitter.com",
+   "square": "cloudlabs"
+  },
+  {
+   "title": "Adobe Project Deep Brush",
+   "url": "https://labs.adobe.com/sneaks/deep-brush",
+   "comments": "https://news.ycombinator.com/item?id=50464947",
+   "time": 1794475650,
+   "points": 3,
+   "site": "labs.adobe.com",
+   "square": "adobe"
+  },
+  {
+   "title": "He let an AI read too many court auction listings. Now he is in a Turkish jail",
+   "url": "https://medium.com/@rkzlyldrm/he-let-an-ai-read-too-many-court-auction-listings-now-he-is-in-a-turkish-jail-a26bd486a43a",
+   "comments": "https://news.ycombinator.com/item?id=50461979",
+   "time": 1794448139,
+   "points": 14,
+   "site": "medium.com",
+   "square": "jail"
+  },
+  {
+   "title": "An AI-driven proof of the Aaronson-Ambainis conjecture was announced",
+   "url": "https://bigthink.com/starts-with-a-bang/ai-proved-quantum-complexity-conjecture/",
+   "comments": "https://news.ycombinator.com/item?id=50459389",
+   "time": 1794434950,
+   "points": 2,
+   "site": "bigthink.com",
+   "square": "maths"
+  },
+  {
+   "title": "Railway's $740K AI Key Incident: How Two Trust Failures Exposed Customer Secrets",
+   "url": "https://medium.com/@inclinq/railways-740k-ai-key-incident-how-two-trust-failures-exposed-customer-secrets-0e018353ff88",
+   "comments": "https://news.ycombinator.com/item?id=50456556",
+   "time": 1794420951,
+   "points": 3,
+   "site": "medium.com",
+   "square": "chernobyl"
+  },
+  {
+   "title": "Australia considers criminal penalties for rogue AI in wake of OpenAI hack",
+   "url": "https://www.bbc.co.uk/news/articles/cmp3g37l566po",
+   "comments": "https://news.ycombinator.com/item?id=50452677",
+   "time": 1794400505,
+   "points": 5,
+   "site": "bbc.co.uk",
+   "square": "deaths"
+  },
+  {
+   "title": "Ukraine's fiber-optic drones get squeezed by AI data center demand",
+   "url": "https://arstechnica.com/gadgets/2026/11/ukraines-fiber-optic-drones-get-squeezed-by-ai-data-center-demand/",
+   "comments": "https://news.ycombinator.com/item?id=50447530",
+   "time": 1794351655,
+   "points": 3,
+   "site": "arstechnica.com",
+   "square": "kinetic"
+  },
+  {
+   "title": "Terence Tao on AI in mathematics (and beyond)",
+   "url": "https://teorth.github.io/tao-web/ai-views.html",
+   "comments": "https://news.ycombinator.com/item?id=50443484",
+   "time": 1794332187,
+   "points": 3,
+   "site": "teorth.github.io",
+   "square": "maths"
+  },
+  {
+   "title": "Trump Says He Told AI Executive to Kiss His Family Goodbye Before Going to Jail",
+   "url": "https://gizmodo.com/trump-says-he-told-an-ai-executive-to-kiss-his-family-goodbye-before-going-to-jail-2000837040",
+   "comments": "https://news.ycombinator.com/item?id=50435784",
+   "time": 1794282024,
+   "points": 3,
+   "site": "gizmodo.com",
+   "square": "jail"
+  },
+  {
+   "title": "Measuring how AI agents handle everyday wet-lab science",
+   "url": "https://openai.com/index/measuring-how-ai-agents-handle-wet-lab-science/",
+   "comments": "https://news.ycombinator.com/item?id=50435074",
+   "time": 1794275424,
+   "points": 2,
+   "site": "openai.com",
+   "square": "cloudlabs"
+  },
+  {
+   "title": "Anthropic must face lawsuit over Claude subscription marketing",
+   "url": "https://www.reuters.com/legal/government/anthropic-must-face-lawsuit-over-claude-subscription-marketing-2026-11-09/",
+   "comments": "https://news.ycombinator.com/item?id=50434100",
+   "time": 1794268301,
+   "points": 8,
+   "site": "reuters.com",
+   "square": "apology"
+  },
+  {
+   "title": "Fireworks AI October 2026 security incident",
+   "url": "https://fireworks.ai/security/bulletins/october-2026-security-incident-update",
+   "comments": "https://news.ycombinator.com/item?id=50430799",
+   "time": 1794253494,
+   "points": 7,
+   "site": "fireworks.ai",
+   "square": "chernobyl"
+  },
+  {
+   "title": "UK will not slow down on AI despite backlash in US, says growth minister",
+   "url": "https://www.ft.com/content/47dba9d2-4c82-4e17-969d-f1728ef13a5a",
+   "comments": "https://news.ycombinator.com/item?id=50429415",
+   "time": 1794248623,
+   "points": 6,
+   "site": "ft.com",
+   "square": "slowdown"
+  },
+  {
+   "title": "Solving Silent State Loss in Multi-Agent Swarms with 3-Way Delta OCC",
+   "url": "https://github.com/rohith0707/agent-occ-lock/discussions/2",
+   "comments": "https://news.ycombinator.com/item?id=50429337",
+   "time": 1794248307,
+   "points": 2,
+   "site": "github.com",
+   "square": "collective"
+  },
+  {
+   "title": "Disney and Adobe are building generative AI tools together",
+   "url": "https://www.theverge.com/tech/1029773/disney-adobe-generative-ai-partnership",
+   "comments": "https://news.ycombinator.com/item?id=50429073",
+   "time": 1794247297,
+   "points": 3,
+   "site": "theverge.com",
+   "square": "adobe"
+  },
+  {
+   "title": "Cosmetics empire crumbles after Adobe website disaster [video]",
+   "url": "https://www.youtube.com/watch?v=TnicUxFL64E",
+   "comments": "https://news.ycombinator.com/item?id=50424732",
+   "time": 1794227642,
+   "points": 3,
+   "site": "youtube.com",
+   "square": "adobe"
+  },
+  {
+   "title": "$6M/Year Cosmetics Empire Crumbles After Adobe Website Disaster [video]",
+   "url": "https://www.youtube.com/watch?v=TnicUxFL64E",
+   "comments": "https://news.ycombinator.com/item?id=50413015",
+   "time": 1794143701,
+   "points": 4,
+   "site": "youtube.com",
+   "square": "adobe"
+  },
+  {
+   "title": "AI agents enter the 'wet lab'",
+   "url": "https://www.nature.com/articles/d41586-026-03270-1",
+   "comments": "https://news.ycombinator.com/item?id=50407717",
+   "time": 1794083029,
+   "points": 3,
+   "site": "nature.com",
+   "square": "cloudlabs"
+  },
+  {
+   "title": "Chatty – Open-source autonomous AI chat agent with tool calling",
+   "url": "https://github.com/PersonaliAI/chatty",
+   "comments": "https://news.ycombinator.com/item?id=50406794",
+   "time": 1794076292,
+   "points": 3,
+   "site": "github.com",
+   "square": "collective"
+  },
+  {
+   "title": "The end of Microsoft Research's AI Frontiers group",
+   "url": "https://hunch.net/?p=13764006",
+   "comments": "https://news.ycombinator.com/item?id=50406563",
+   "time": 1794074537,
+   "points": 515,
+   "site": "hunch.net",
+   "square": "microsoft"
+  },
+  {
+   "title": "Are You Ready for Superintelligence?",
+   "url": "https://twitter.com/knowerofmarkets/status/2103138714050331089",
+   "comments": "https://news.ycombinator.com/item?id=50402180",
+   "time": 1794033088,
+   "points": 2,
+   "site": "twitter.com",
+   "square": "asi"
+  },
+  {
+   "title": "My personal Navier-Stokes or How Claude rebuilt the game we wrote in high school",
+   "url": "https://writing.pointnine.com/p/my-personal-navier-stokes-or-how",
+   "comments": "https://news.ycombinator.com/item?id=50401266",
+   "time": 1794021100,
+   "points": 3,
+   "site": "writing.pointnine.com",
+   "square": "maths"
+  },
+  {
+   "title": "Will AI Kill Mathematics?",
+   "url": "https://www.youtube.com/watch?v=WLYW6BPkkIk",
+   "comments": "https://news.ycombinator.com/item?id=50397506",
+   "time": 1793994914,
+   "points": 4,
+   "site": "youtube.com",
+   "square": "maths"
+  },
+  {
+   "title": "So Should We Slow Down AI?",
+   "url": "https://essaypod.com/essay/so-should-we-slow-down-or-stop-ai",
+   "comments": "https://news.ycombinator.com/item?id=50396923",
+   "time": 1793992363,
+   "points": 2,
+   "site": "essaypod.com",
+   "square": "slowdown"
+  },
+  {
+   "title": "Cross-platform frameworks are dead. AI killed them",
+   "url": "https://www.werkbook.app/articles/cross-platform-frameworks-are-dead-ai-killed-them?locale=en",
+   "comments": "https://news.ycombinator.com/item?id=50391701",
+   "time": 1793969222,
+   "points": 3,
+   "site": "werkbook.app",
+   "square": "deaths"
+  },
+  {
+   "title": "Launch a swarm of obliterated AI agents to hack your site",
+   "url": "https://mockhack.com",
+   "comments": "https://news.ycombinator.com/item?id=50391195",
+   "time": 1793965559,
+   "points": 4,
+   "site": "mockhack.com",
+   "square": "collective"
+  },
+  {
+   "title": "Anthropic is rapidly accelerating AI development amid slowdown calls",
+   "url": "https://apnews.com/article/anthropic-metr-ai-claude-acceleration-9cf8c590ffc1abdb489179bdccc69c23",
+   "comments": "https://news.ycombinator.com/item?id=50390830",
+   "time": 1793962919,
+   "points": 6,
+   "site": "apnews.com",
+   "square": "slowdown"
+  },
+  {
+   "title": "Nasdaq worst day in 19 months, investors bet on AI slowdown after Democrats win",
+   "url": "https://www.theguardian.com/business/2026/nov/05/nasdaq-heading-for-worst-day-in-18-months-as-wall-street-sustains-widespread-losses",
+   "comments": "https://news.ycombinator.com/item?id=50390352",
+   "time": 1793958915,
+   "points": 6,
+   "site": "theguardian.com",
+   "square": "slowdown"
+  },
+  {
+   "title": "AI is changing mathematics – but not how you think",
+   "url": "https://www.npr.org/2026/11/04/nx-s1-6010471/ai-math-navier-stokes-mathematicians-openai",
+   "comments": "https://news.ycombinator.com/item?id=50388872",
+   "time": 1793946340,
+   "points": 3,
+   "site": "npr.org",
+   "square": "maths"
+  },
+  {
+   "title": "Superintelligence – Why the people building it keep warning us about it",
+   "url": "https://byjorin.substack.com/p/the-superintelligence-story",
+   "comments": "https://news.ycombinator.com/item?id=50386729",
+   "time": 1793926049,
+   "points": 2,
+   "site": "byjorin.substack.com",
+   "square": "asi"
+  },
+  {
+   "title": "I abused agent swarms to collect all your data (how to make it work)",
+   "url": "https://www.tinyfish.ai/blog/inside-tinyset",
+   "comments": "https://news.ycombinator.com/item?id=50382165",
+   "time": 1793901529,
+   "points": 4,
+   "site": "tinyfish.ai",
+   "square": "collective"
+  },
+  {
+   "title": "Yassamin Ansari: Top of the Democratic agenda on day 1 pause on advanced AI dev",
+   "url": "https://twitter.com/RepYassAnsari/status/2118054336077127797",
+   "comments": "https://news.ycombinator.com/item?id=50372911",
+   "time": 1793835060,
+   "points": 4,
+   "site": "twitter.com",
+   "square": "slowdown"
+  },
+  {
+   "title": "Abdul El-Sayed is the Pause AI candidate: Chinese labs are just spoofing off US",
+   "url": "https://twitter.com/ONagel33303/status/2117452882773684550",
+   "comments": "https://news.ycombinator.com/item?id=50370680",
+   "time": 1793822244,
+   "points": 5,
+   "site": "twitter.com",
+   "square": "slowdown"
+  },
+  {
+   "title": "Ukraine's drone strikes spur hasty Russian plans for underground data centers",
+   "url": "https://arstechnica.com/ai/2026/11/russia-looks-to-hide-data-centers-underground-as-ukrainian-drones-strike-back/",
+   "comments": "https://news.ycombinator.com/item?id=50366540",
+   "time": 1793804554,
+   "points": 2,
+   "site": "arstechnica.com",
+   "square": "kinetic"
+  },
+  {
+   "title": "Disaster is still better than AI",
+   "url": "https://jasonpolak.substack.com/p/disaster-is-still-better-than-ai",
+   "comments": "https://news.ycombinator.com/item?id=50365009",
+   "time": 1793797526,
+   "points": 14,
+   "site": "jasonpolak.substack.com",
+   "square": "chernobyl"
+  },
+  {
+   "title": "Finite Agent Machines: guarantees for dynamic agent swarms [pdf]",
+   "url": "https://github.com/DeleganceAI/alinery/blob/main/whitepaper/finite-agent-machines.pdf",
+   "comments": "https://news.ycombinator.com/item?id=50355862",
+   "time": 1793729801,
+   "points": 2,
+   "site": "github.com",
+   "square": "collective"
+  },
+  {
+   "title": "I Think AI Just Killed the Plugin Industry",
+   "url": "https://www.youtube.com/watch?v=kVBXHzdCOP0",
+   "comments": "https://news.ycombinator.com/item?id=50355528",
+   "time": 1793728600,
+   "points": 2,
+   "site": "youtube.com",
+   "square": "deaths"
+  },
+  {
+   "title": "The U.S. Census Bureau and \"Super Intelligence\"",
+   "url": "https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/",
+   "comments": "https://news.ycombinator.com/item?id=50336840",
+   "time": 1793627745,
+   "points": 127,
+   "site": "simonwillison.net",
+   "square": "asi"
+  },
+  {
+   "title": "AI Software Clones Are Coming for Big-Name Companies Like Adobe",
+   "url": "https://www.engadget.com/2302459/ai-software-clones-coming-for-big-name-companies-adobe/",
+   "comments": "https://news.ycombinator.com/item?id=50327750",
+   "time": 1793554667,
+   "points": 6,
+   "site": "engadget.com",
+   "square": "adobe"
+  },
+  {
+   "title": "The surprising leadership dynamics in agent swarms",
+   "url": "https://www.raindrop.ai/blog/agent-swarm-leadership/",
+   "comments": "https://news.ycombinator.com/item?id=50326934",
+   "time": 1793549498,
+   "points": 2,
+   "site": "raindrop.ai",
+   "square": "collective"
+  },
+  {
+   "title": "AI agent swarms in Minecraft fail to build civilization, drown in bureaucracy",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agent-swarms-unleashed-in-minecraft-to-build-a-thriving-civilization-50-agent-teams-fail-after-falling-into-paralyzing-bureaucracy",
+   "comments": "https://news.ycombinator.com/item?id=50325662",
+   "time": 1793540844,
+   "points": 182,
+   "site": "tomshardware.com",
+   "square": "collective"
+  },
+  {
+   "title": "Why Sam Altman is against a single superintelligence",
+   "url": "https://cheekypint.substack.com/p/why-sam-altman-is-against-a-single",
+   "comments": "https://news.ycombinator.com/item?id=50322716",
+   "time": 1793507413,
+   "points": 2,
+   "site": "cheekypint.substack.com",
+   "square": "asi"
+  }
+ ]
+}
