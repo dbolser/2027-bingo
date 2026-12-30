@@ -1,6 +1,15 @@
 {
- "updated": 1798659541,
+ "updated": 1798659728,
  "stories": [
+  {
+   "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
+   "url": "https://massr.net/maths/two-synthetic-rh/",
+   "comments": "https://news.ycombinator.com/item?id=51123175",
+   "time": 1798659531,
+   "points": 2,
+   "site": "massr.net",
+   "square": "maths"
+  },
   {
    "title": "AI will come for historians just as it's come for coders and mathematicians",
    "url": "https://mansubat.com/1173",
@@ -1745,15 +1754,6 @@
    "time": 1795659986,
    "points": 9,
    "site": "proofsandprompts.com",
-   "square": "maths"
-  },
-  {
-   "title": "Riemann Hypothesis Catastrophe(2020)",
-   "url": "https://www.lesswrong.com/w/riemann-hypothesis-catastrophe",
-   "comments": "https://news.ycombinator.com/item?id=50650548",
-   "time": 1795659124,
-   "points": 4,
-   "site": "lesswrong.com",
    "square": "maths"
   },
   {
