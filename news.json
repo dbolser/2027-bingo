@@ -1,12 +1,30 @@
 {
- "updated": 1798659799,
+ "updated": 1798698815,
  "stories": [
+  {
+   "title": "Human directed agent swarm claims to have found a lot of fraud by City of Austin",
+   "url": "https://twitter.com/atxdatadigger/status/2131392602280694217",
+   "comments": "https://news.ycombinator.com/item?id=51128917",
+   "time": 1798693966,
+   "points": 10,
+   "site": "twitter.com",
+   "square": "collective"
+  },
+  {
+   "title": "Autonomous Infrastructure for AI Agents",
+   "url": "https://moltbunker.com/",
+   "comments": "https://news.ycombinator.com/item?id=51124666",
+   "time": 1798666178,
+   "points": 2,
+   "site": "moltbunker.com",
+   "square": "collective"
+  },
   {
    "title": "Two disjoint Riemann Hypothesis proofs in constantterm/gln, no Challenge.lean",
    "url": "https://massr.net/maths/two-synthetic-rh/",
    "comments": "https://news.ycombinator.com/item?id=51123175",
    "time": 1798659531,
-   "points": 2,
+   "points": 98,
    "site": "massr.net",
    "square": "maths"
   },
@@ -87,7 +105,7 @@
    "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
    "comments": "https://news.ycombinator.com/item?id=51109302",
    "time": 1798575463,
-   "points": 19,
+   "points": 20,
    "site": "scientificamerican.com",
    "square": "maths"
   },
@@ -105,7 +123,7 @@
    "url": "https://github.com/constantterm/gln",
    "comments": "https://news.ycombinator.com/item?id=51102377",
    "time": 1798545502,
-   "points": 332,
+   "points": 336,
    "site": "github.com",
    "square": "maths"
   },
@@ -132,7 +150,7 @@
    "url": "https://emeraldbook.org/news/dec-2526-2/",
    "comments": "https://news.ycombinator.com/item?id=51098769",
    "time": 1798517601,
-   "points": 470,
+   "points": 474,
    "site": "emeraldbook.org",
    "square": "chernobyl"
   },
@@ -141,7 +159,7 @@
    "url": "https://emeraldbook.org/news/dec-2526-2/",
    "comments": "https://news.ycombinator.com/item?id=51098769",
    "time": 1798517601,
-   "points": 470,
+   "points": 474,
    "site": "emeraldbook.org",
    "square": "deaths"
   },
@@ -213,7 +231,7 @@
    "url": "https://github.com/CyberTofue/Superintelligence-1",
    "comments": "https://news.ycombinator.com/item?id=51062125",
    "time": 1798298970,
-   "points": 253,
+   "points": 254,
    "site": "github.com",
    "square": "asi"
   },
@@ -2781,15 +2799,6 @@
    "points": 182,
    "site": "tomshardware.com",
    "square": "collective"
-  },
-  {
-   "title": "Why Sam Altman is against a single superintelligence",
-   "url": "https://cheekypint.substack.com/p/why-sam-altman-is-against-a-single",
-   "comments": "https://news.ycombinator.com/item?id=50322716",
-   "time": 1793507413,
-   "points": 2,
-   "site": "cheekypint.substack.com",
-   "square": "asi"
   }
  ]
 }
