@@ -1,12 +1,48 @@
 {
- "updated": 1798714809,
+ "updated": 1798746887,
  "stories": [
+  {
+   "title": "I built and shut down an agent swarm harness (and then pivoted)",
+   "url": "https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness/",
+   "comments": "https://news.ycombinator.com/item?id=51133830",
+   "time": 1798729932,
+   "points": 2,
+   "site": "blog.jyotiska.in",
+   "square": "collective"
+  },
+  {
+   "title": "The year that AI broke mathematics",
+   "url": "https://www.washingtonpost.com/technology/2026/12/29/year-that-ai-broke-mathematics/",
+   "comments": "https://news.ycombinator.com/item?id=51133745",
+   "time": 1798729563,
+   "points": 2,
+   "site": "washingtonpost.com",
+   "square": "maths"
+  },
+  {
+   "title": "Them AI: The first network of autonomous agents for people and business",
+   "url": "https://usethem.ai/",
+   "comments": "https://news.ycombinator.com/item?id=51133447",
+   "time": 1798728305,
+   "points": 4,
+   "site": "usethem.ai",
+   "square": "collective"
+  },
+  {
+   "title": "AI is good at math. Can it teach it, too?",
+   "url": "https://www.bostonglobe.com/2026/12/31/business/ai-math-tutor-teacher-umass/",
+   "comments": "https://news.ycombinator.com/item?id=51133223",
+   "time": 1798727357,
+   "points": 2,
+   "site": "bostonglobe.com",
+   "square": "maths"
+  },
   {
    "title": "Math's 'grand unified theory' may be partly solved thanks to AI",
    "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
    "comments": "https://news.ycombinator.com/item?id=51130686",
    "time": 1798711284,
-   "points": 3,
+   "points": 5,
    "site": "scientificamerican.com",
    "square": "maths"
   },
@@ -15,7 +51,7 @@
    "url": "https://www.notebookcheck.net/Anthropic-hit-with-class-action-lawsuit-after-Claude-Desktop-secretly-scanned-users-PCs.1492758.0.html",
    "comments": "https://news.ycombinator.com/item?id=51130571",
    "time": 1798710379,
-   "points": 5,
+   "points": 8,
    "site": "notebookcheck.net",
    "square": "apology"
   },
@@ -24,7 +60,7 @@
    "url": "https://twitter.com/atxdatadigger/status/2131392602280694217",
    "comments": "https://news.ycombinator.com/item?id=51128917",
    "time": 1798693966,
-   "points": 19,
+   "points": 20,
    "site": "twitter.com",
    "square": "collective"
   },
@@ -42,7 +78,7 @@
    "url": "https://massr.net/maths/two-synthetic-rh/",
    "comments": "https://news.ycombinator.com/item?id=51123175",
    "time": 1798659531,
-   "points": 104,
+   "points": 106,
    "site": "massr.net",
    "square": "maths"
   },
@@ -132,7 +168,7 @@
    "url": "https://github.com/constantterm/gln",
    "comments": "https://news.ycombinator.com/item?id=51102377",
    "time": 1798545502,
-   "points": 337,
+   "points": 339,
    "site": "github.com",
    "square": "maths"
   },
@@ -630,15 +666,6 @@
    "points": 2,
    "site": "doj.nh.gov",
    "square": "apology"
-  },
-  {
-   "title": "AI makes mathematians useful, not obsolete",
-   "url": "https://www.wsj.com/opinion/ai-makes-mathematicians-useful-not-obsolete-bca931f3",
-   "comments": "https://news.ycombinator.com/item?id=50935477",
-   "time": 1797514092,
-   "points": 4,
-   "site": "wsj.com",
-   "square": "maths"
   },
   {
    "title": "Innocent People Are Getting Arrested Because of AI Facial-Recognition Flaws",
@@ -2693,15 +2720,6 @@
    "square": "slowdown"
   },
   {
-   "title": "AI is changing mathematics – but not how you think",
-   "url": "https://www.npr.org/2026/11/04/nx-s1-6010471/ai-math-navier-stokes-mathematicians-openai",
-   "comments": "https://news.ycombinator.com/item?id=50388872",
-   "time": 1793946340,
-   "points": 3,
-   "site": "npr.org",
-   "square": "maths"
-  },
-  {
    "title": "Superintelligence – Why the people building it keep warning us about it",
    "url": "https://byjorin.substack.com/p/the-superintelligence-story",
    "comments": "https://news.ycombinator.com/item?id=50386729",
@@ -2781,33 +2799,6 @@
    "points": 127,
    "site": "simonwillison.net",
    "square": "asi"
-  },
-  {
-   "title": "AI Software Clones Are Coming for Big-Name Companies Like Adobe",
-   "url": "https://www.engadget.com/2302459/ai-software-clones-coming-for-big-name-companies-adobe/",
-   "comments": "https://news.ycombinator.com/item?id=50327750",
-   "time": 1793554667,
-   "points": 6,
-   "site": "engadget.com",
-   "square": "adobe"
-  },
-  {
-   "title": "The surprising leadership dynamics in agent swarms",
-   "url": "https://www.raindrop.ai/blog/agent-swarm-leadership/",
-   "comments": "https://news.ycombinator.com/item?id=50326934",
-   "time": 1793549498,
-   "points": 2,
-   "site": "raindrop.ai",
-   "square": "collective"
-  },
-  {
-   "title": "AI agent swarms in Minecraft fail to build civilization, drown in bureaucracy",
-   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-agent-swarms-unleashed-in-minecraft-to-build-a-thriving-civilization-50-agent-teams-fail-after-falling-into-paralyzing-bureaucracy",
-   "comments": "https://news.ycombinator.com/item?id=50325662",
-   "time": 1793540844,
-   "points": 182,
-   "site": "tomshardware.com",
-   "square": "collective"
   }
  ]
 }
