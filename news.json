@@ -1,12 +1,30 @@
 {
- "updated": 1798698815,
+ "updated": 1798714809,
  "stories": [
+  {
+   "title": "Math's 'grand unified theory' may be partly solved thanks to AI",
+   "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
+   "comments": "https://news.ycombinator.com/item?id=51130686",
+   "time": 1798711284,
+   "points": 3,
+   "site": "scientificamerican.com",
+   "square": "maths"
+  },
+  {
+   "title": "Anthropic' class action lawsuit after Claude Desktop scanned users' PCs",
+   "url": "https://www.notebookcheck.net/Anthropic-hit-with-class-action-lawsuit-after-Claude-Desktop-secretly-scanned-users-PCs.1492758.0.html",
+   "comments": "https://news.ycombinator.com/item?id=51130571",
+   "time": 1798710379,
+   "points": 5,
+   "site": "notebookcheck.net",
+   "square": "apology"
+  },
   {
    "title": "Human directed agent swarm claims to have found a lot of fraud by City of Austin",
    "url": "https://twitter.com/atxdatadigger/status/2131392602280694217",
    "comments": "https://news.ycombinator.com/item?id=51128917",
    "time": 1798693966,
-   "points": 10,
+   "points": 19,
    "site": "twitter.com",
    "square": "collective"
   },
@@ -24,7 +42,7 @@
    "url": "https://massr.net/maths/two-synthetic-rh/",
    "comments": "https://news.ycombinator.com/item?id=51123175",
    "time": 1798659531,
-   "points": 98,
+   "points": 104,
    "site": "massr.net",
    "square": "maths"
   },
@@ -101,15 +119,6 @@
    "square": "maths"
   },
   {
-   "title": "Math's 'grand unified theory' may be partly solved thanks to AI",
-   "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
-   "comments": "https://news.ycombinator.com/item?id=51109302",
-   "time": 1798575463,
-   "points": 20,
-   "site": "scientificamerican.com",
-   "square": "maths"
-  },
-  {
    "title": "Someone may have proved part of the grand unified theory of mathematics with AI",
    "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
    "comments": "https://news.ycombinator.com/item?id=51108369",
@@ -123,7 +132,7 @@
    "url": "https://github.com/constantterm/gln",
    "comments": "https://news.ycombinator.com/item?id=51102377",
    "time": 1798545502,
-   "points": 336,
+   "points": 337,
    "site": "github.com",
    "square": "maths"
   },
