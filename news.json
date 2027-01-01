@@ -1,6 +1,60 @@
 {
- "updated": 1798746887,
+ "updated": 1798786914,
  "stories": [
+  {
+   "title": "Breakthrough in Millennium Prize Problem Using Ancient Indian Mathematics and AI",
+   "url": "https://bsdproof.com/#conjecture",
+   "comments": "https://news.ycombinator.com/item?id=51143237",
+   "time": 1798781061,
+   "points": 6,
+   "site": "bsdproof.com",
+   "square": "maths"
+  },
+  {
+   "title": "Can an AI be a math surgeon for other AIs? Testing weight-space programming",
+   "url": "https://pr-132-openteams-engineering-blog.openteams-account.workers.dev/engineering-blog/weight-space-programming-3d-nets-bert/",
+   "comments": "https://news.ycombinator.com/item?id=51139808",
+   "time": 1798757320,
+   "points": 2,
+   "site": "pr-132-openteams-engineering-blog.openteams-account.workers.dev",
+   "square": "maths"
+  },
+  {
+   "title": "OpenAI releases math papers on cosmic censorship, Navier-Stokes blowup and more",
+   "url": "https://github.com/openai/math/tree/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints",
+   "comments": "https://news.ycombinator.com/item?id=51139752",
+   "time": 1798757016,
+   "points": 8,
+   "site": "github.com",
+   "square": "maths"
+  },
+  {
+   "title": "Claude users sue Anthropic over hidden 'Umber Finch' scanning software",
+   "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+   "comments": "https://news.ycombinator.com/item?id=51138276",
+   "time": 1798748295,
+   "points": 5,
+   "site": "tomshardware.com",
+   "square": "apology"
+  },
+  {
+   "title": "Building Medical Superintelligence",
+   "url": "https://microsoft.ai/news/building-medical-superintelligence/",
+   "comments": "https://news.ycombinator.com/item?id=51137792",
+   "time": 1798746042,
+   "points": 2,
+   "site": "microsoft.ai",
+   "square": "asi"
+  },
+  {
+   "title": "A task AGI RSI plan",
+   "url": "https://www.lesswrong.com/posts/iyuiYNBrcrbmvobaQ/a-task-agi-rsi-plan",
+   "comments": "https://news.ycombinator.com/item?id=51135745",
+   "time": 1798737694,
+   "points": 2,
+   "site": "lesswrong.com",
+   "square": "asi"
+  },
   {
    "title": "I built and shut down an agent swarm harness (and then pivoted)",
    "url": "https://blog.jyotiska.in/i-shut-down-my-agent-swarm-harness/",
@@ -168,7 +222,7 @@
    "url": "https://github.com/constantterm/gln",
    "comments": "https://news.ycombinator.com/item?id=51102377",
    "time": 1798545502,
-   "points": 339,
+   "points": 340,
    "site": "github.com",
    "square": "maths"
   },
@@ -195,7 +249,7 @@
    "url": "https://emeraldbook.org/news/dec-2526-2/",
    "comments": "https://news.ycombinator.com/item?id=51098769",
    "time": 1798517601,
-   "points": 474,
+   "points": 476,
    "site": "emeraldbook.org",
    "square": "chernobyl"
   },
@@ -204,7 +258,7 @@
    "url": "https://emeraldbook.org/news/dec-2526-2/",
    "comments": "https://news.ycombinator.com/item?id=51098769",
    "time": 1798517601,
-   "points": 474,
+   "points": 476,
    "site": "emeraldbook.org",
    "square": "deaths"
   },
@@ -620,15 +674,6 @@
    "time": 1797564233,
    "points": 3,
    "site": "science.org",
-   "square": "maths"
-  },
-  {
-   "title": "The year AI blindsided math [video]",
-   "url": "https://www.youtube.com/watch?v=-cc1C_UGvjU",
-   "comments": "https://news.ycombinator.com/item?id=50944882",
-   "time": 1797551643,
-   "points": 3,
-   "site": "youtube.com",
    "square": "maths"
   },
   {
@@ -1802,15 +1847,6 @@
    "square": "maths"
   },
   {
-   "title": "The AHM's awkward position on the Riemann Hypothesis being solved",
-   "url": "https://proofsandprompts.com/2026/11/25/on-the-ahms-awkward-position-on-the-riemann-hypothesis-being-solved/",
-   "comments": "https://news.ycombinator.com/item?id=50650658",
-   "time": 1795659986,
-   "points": 9,
-   "site": "proofsandprompts.com",
-   "square": "maths"
-  },
-  {
    "title": "AI is 'the end of mathematics as we know it' – where does the field go next?",
    "url": "https://www.nature.com/articles/d41586-026-03719-3",
    "comments": "https://news.ycombinator.com/item?id=50647659",
@@ -1890,15 +1926,6 @@
    "points": 2,
    "site": "soargram.io",
    "square": "maths"
-  },
-  {
-   "title": "Why Is China Not Freaking Out about AGI?",
-   "url": "https://www.richardhanania.com/p/why-is-china-not-freaking-out-about",
-   "comments": "https://news.ycombinator.com/item?id=50611482",
-   "time": 1795441813,
-   "points": 3,
-   "site": "richardhanania.com",
-   "square": "asi"
   },
   {
    "title": "AI Riemann Hypothesis proof is true, independent mathematicians confirm",
@@ -2663,15 +2690,6 @@
    "time": 1794021100,
    "points": 3,
    "site": "writing.pointnine.com",
-   "square": "maths"
-  },
-  {
-   "title": "Will AI Kill Mathematics?",
-   "url": "https://www.youtube.com/watch?v=WLYW6BPkkIk",
-   "comments": "https://news.ycombinator.com/item?id=50397506",
-   "time": 1793994914,
-   "points": 4,
-   "site": "youtube.com",
    "square": "maths"
   },
   {
