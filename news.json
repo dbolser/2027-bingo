@@ -1,12 +1,84 @@
 {
- "updated": 1798786914,
+ "updated": 1798833364,
  "stories": [
+  {
+   "title": "Rogue AI Agent Incidents of 2026",
+   "url": "https://blog.herlein.com/post/rogue-ai-agent-incidents-2026/",
+   "comments": "https://news.ycombinator.com/item?id=51147302",
+   "time": 1798814246,
+   "points": 2,
+   "site": "blog.herlein.com",
+   "square": "chernobyl"
+  },
+  {
+   "title": "Rogue AI Agent Incidents of 2026",
+   "url": "https://blog.herlein.com/post/rogue-ai-agent-incidents-2026/",
+   "comments": "https://news.ycombinator.com/item?id=51147302",
+   "time": 1798814246,
+   "points": 2,
+   "site": "blog.herlein.com",
+   "square": "deaths"
+  },
+  {
+   "title": "As AI Closed in on 'Unique Games' Proof, Researchers Raced to Beat the Machines",
+   "url": "https://www.quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007/",
+   "comments": "https://news.ycombinator.com/item?id=51147044",
+   "time": 1798812880,
+   "points": 5,
+   "site": "quantamagazine.org",
+   "square": "maths"
+  },
+  {
+   "title": "AGI Nihilism",
+   "url": "https://alexop.dev/posts/agi-nihilism/",
+   "comments": "https://news.ycombinator.com/item?id=51146778",
+   "time": 1798811422,
+   "points": 6,
+   "site": "alexop.dev",
+   "square": "asi"
+  },
+  {
+   "title": "How bad a disaster will it take to slow down AI development?",
+   "url": "https://economist.com/briefing/2026/12/30/how-bad-a-disaster-will-it-take-to-slow-down-ai-development",
+   "comments": "https://news.ycombinator.com/item?id=51145591",
+   "time": 1798803272,
+   "points": 9,
+   "site": "economist.com",
+   "square": "chernobyl"
+  },
+  {
+   "title": "How bad a disaster will it take to slow down AI development?",
+   "url": "https://economist.com/briefing/2026/12/30/how-bad-a-disaster-will-it-take-to-slow-down-ai-development",
+   "comments": "https://news.ycombinator.com/item?id=51145591",
+   "time": 1798803272,
+   "points": 9,
+   "site": "economist.com",
+   "square": "slowdown"
+  },
+  {
+   "title": "Can AGI end human hubris and return a paradise-like state of existence",
+   "url": "https://news.ycombinator.com/item?id=51145319",
+   "comments": "https://news.ycombinator.com/item?id=51145319",
+   "time": 1798801356,
+   "points": 2,
+   "site": "news.ycombinator.com",
+   "square": "asi"
+  },
+  {
+   "title": "AI is coming up with math that even experts find strange",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "comments": "https://news.ycombinator.com/item?id=51144323",
+   "time": 1798792596,
+   "points": 2,
+   "site": "techcrunch.com",
+   "square": "maths"
+  },
   {
    "title": "Breakthrough in Millennium Prize Problem Using Ancient Indian Mathematics and AI",
    "url": "https://bsdproof.com/#conjecture",
    "comments": "https://news.ycombinator.com/item?id=51143237",
    "time": 1798781061,
-   "points": 6,
+   "points": 8,
    "site": "bsdproof.com",
    "square": "maths"
   },
@@ -24,7 +96,7 @@
    "url": "https://github.com/openai/math/tree/a2bbc6fd79ca59f967fa6599169d1e688ca75185/preprints",
    "comments": "https://news.ycombinator.com/item?id=51139752",
    "time": 1798757016,
-   "points": 8,
+   "points": 15,
    "site": "github.com",
    "square": "maths"
   },
@@ -33,7 +105,7 @@
    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
    "comments": "https://news.ycombinator.com/item?id=51138276",
    "time": 1798748295,
-   "points": 5,
+   "points": 6,
    "site": "tomshardware.com",
    "square": "apology"
   },
@@ -87,7 +159,7 @@
    "url": "https://www.bostonglobe.com/2026/12/31/business/ai-math-tutor-teacher-umass/",
    "comments": "https://news.ycombinator.com/item?id=51133223",
    "time": 1798727357,
-   "points": 2,
+   "points": 3,
    "site": "bostonglobe.com",
    "square": "maths"
   },
@@ -96,7 +168,7 @@
    "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
    "comments": "https://news.ycombinator.com/item?id=51130686",
    "time": 1798711284,
-   "points": 5,
+   "points": 6,
    "site": "scientificamerican.com",
    "square": "maths"
   },
@@ -236,6 +308,15 @@
    "square": "collective"
   },
   {
+   "title": "LibreFang is a production-grade runtime for autonomous AI agents",
+   "url": "https://librefang.ai/",
+   "comments": "https://news.ycombinator.com/item?id=51101602",
+   "time": 1798539723,
+   "points": 2,
+   "site": "librefang.ai",
+   "square": "collective"
+  },
+  {
    "title": "The day mathematics changed: the AI crisis [video]",
    "url": "https://www.youtube.com/watch?v=gnOr9TbViPk",
    "comments": "https://news.ycombinator.com/item?id=51098961",
@@ -249,7 +330,7 @@
    "url": "https://emeraldbook.org/news/dec-2526-2/",
    "comments": "https://news.ycombinator.com/item?id=51098769",
    "time": 1798517601,
-   "points": 476,
+   "points": 478,
    "site": "emeraldbook.org",
    "square": "chernobyl"
   },
@@ -258,7 +339,7 @@
    "url": "https://emeraldbook.org/news/dec-2526-2/",
    "comments": "https://news.ycombinator.com/item?id=51098769",
    "time": 1798517601,
-   "points": 476,
+   "points": 478,
    "site": "emeraldbook.org",
    "square": "deaths"
   },
@@ -666,15 +747,6 @@
    "points": 5,
    "site": "openai.com",
    "square": "asi"
-  },
-  {
-   "title": "The AI revolution in math is Science's 2026 Breakthrough of the Year",
-   "url": "https://www.science.org/content/article/breakthrough-2026",
-   "comments": "https://news.ycombinator.com/item?id=50946534",
-   "time": 1797564233,
-   "points": 3,
-   "site": "science.org",
-   "square": "maths"
   },
   {
    "title": "Adobe's Record Revenue Is Overshadowed by Its Awkward AI Balancing Act",
@@ -2808,15 +2880,6 @@
    "points": 2,
    "site": "youtube.com",
    "square": "deaths"
-  },
-  {
-   "title": "The U.S. Census Bureau and \"Super Intelligence\"",
-   "url": "https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/",
-   "comments": "https://news.ycombinator.com/item?id=50336840",
-   "time": 1793627745,
-   "points": 127,
-   "site": "simonwillison.net",
-   "square": "asi"
   }
  ]
 }
