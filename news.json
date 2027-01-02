@@ -1,6 +1,33 @@
 {
- "updated": 1798833364,
+ "updated": 1798871502,
  "stories": [
+  {
+   "title": "Incoming US House speaker Jeffries urges AI pause",
+   "url": "https://www.reuters.com/legal/litigation/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-2027-01-01/",
+   "comments": "https://news.ycombinator.com/item?id=51156623",
+   "time": 1798867540,
+   "points": 6,
+   "site": "reuters.com",
+   "square": "slowdown"
+  },
+  {
+   "title": "AI discovering simpler or more elegant proofs of known mathematical results?",
+   "url": "https://mathoverflow.net/questions/521172/examples-of-ai-discovering-simpler-or-more-elegant-proofs-of-known-mathematical",
+   "comments": "https://news.ycombinator.com/item?id=51154295",
+   "time": 1798849141,
+   "points": 3,
+   "site": "mathoverflow.net",
+   "square": "maths"
+  },
+  {
+   "title": "New York's AI law: report critical incidents within 72 hours",
+   "url": "https://www.reuters.com/legal/litigation/new-yorks-ai-safety-law-takes-effect-requiring-developers-report-critical-2027-01-01/",
+   "comments": "https://news.ycombinator.com/item?id=51152138",
+   "time": 1798837327,
+   "points": 4,
+   "site": "reuters.com",
+   "square": "chernobyl"
+  },
   {
    "title": "Rogue AI Agent Incidents of 2026",
    "url": "https://blog.herlein.com/post/rogue-ai-agent-incidents-2026/",
@@ -20,11 +47,11 @@
    "square": "deaths"
   },
   {
-   "title": "As AI Closed in on 'Unique Games' Proof, Researchers Raced to Beat the Machines",
+   "title": "As AI closed in on 'unique games' proof, researchers raced to beat the machines",
    "url": "https://www.quantamagazine.org/as-ai-closed-in-on-unique-games-proof-researchers-raced-to-beat-the-machines-20261007/",
    "comments": "https://news.ycombinator.com/item?id=51147044",
    "time": 1798812880,
-   "points": 5,
+   "points": 6,
    "site": "quantamagazine.org",
    "square": "maths"
   },
@@ -294,7 +321,7 @@
    "url": "https://github.com/constantterm/gln",
    "comments": "https://news.ycombinator.com/item?id=51102377",
    "time": 1798545502,
-   "points": 340,
+   "points": 341,
    "site": "github.com",
    "square": "maths"
   },
