@@ -1,14 +1,50 @@
 {
- "updated": 1798871502,
+ "updated": 1798914518,
  "stories": [
+  {
+   "title": "Physical AI's big year came with warning signs of a possible slowdown",
+   "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/",
+   "comments": "https://news.ycombinator.com/item?id=51161198",
+   "time": 1798904735,
+   "points": 2,
+   "site": "arstechnica.com",
+   "square": "slowdown"
+  },
+  {
+   "title": "Supercoordination, Not Superintelligence",
+   "url": "https://www.elialfordjones.com/essays/supercoordination.html",
+   "comments": "https://news.ycombinator.com/item?id=51160831",
+   "time": 1798902653,
+   "points": 2,
+   "site": "elialfordjones.com",
+   "square": "asi"
+  },
+  {
+   "title": "Anthropic Apologizes for Sharing Claude Chat and Location Data",
+   "url": "https://www.bloomberg.com/news/articles/2027-01-01/anthropic-apologizes-for-sharing-claude-chat-and-location-data",
+   "comments": "https://news.ycombinator.com/item?id=51160796",
+   "time": 1798902439,
+   "points": 85,
+   "site": "bloomberg.com",
+   "square": "apology"
+  },
   {
    "title": "Incoming US House speaker Jeffries urges AI pause",
    "url": "https://www.reuters.com/legal/litigation/incoming-us-house-speaker-jeffries-urges-ai-pause-ft-reports-2027-01-01/",
    "comments": "https://news.ycombinator.com/item?id=51156623",
    "time": 1798867540,
-   "points": 6,
+   "points": 11,
    "site": "reuters.com",
    "square": "slowdown"
+  },
+  {
+   "title": "Decentralized Agent Swarms: How Do Agents Communicate and Coordinate?",
+   "url": "https://arxiv.org/abs/2612.31265",
+   "comments": "https://news.ycombinator.com/item?id=51156560",
+   "time": 1798866899,
+   "points": 2,
+   "site": "arxiv.org",
+   "square": "collective"
   },
   {
    "title": "AI discovering simpler or more elegant proofs of known mathematical results?",
@@ -69,7 +105,7 @@
    "url": "https://economist.com/briefing/2026/12/30/how-bad-a-disaster-will-it-take-to-slow-down-ai-development",
    "comments": "https://news.ycombinator.com/item?id=51145591",
    "time": 1798803272,
-   "points": 9,
+   "points": 10,
    "site": "economist.com",
    "square": "chernobyl"
   },
@@ -78,7 +114,7 @@
    "url": "https://economist.com/briefing/2026/12/30/how-bad-a-disaster-will-it-take-to-slow-down-ai-development",
    "comments": "https://news.ycombinator.com/item?id=51145591",
    "time": 1798803272,
-   "points": 9,
+   "points": 10,
    "site": "economist.com",
    "square": "slowdown"
   },
@@ -357,7 +393,7 @@
    "url": "https://emeraldbook.org/news/dec-2526-2/",
    "comments": "https://news.ycombinator.com/item?id=51098769",
    "time": 1798517601,
-   "points": 478,
+   "points": 482,
    "site": "emeraldbook.org",
    "square": "chernobyl"
   },
@@ -366,7 +402,7 @@
    "url": "https://emeraldbook.org/news/dec-2526-2/",
    "comments": "https://news.ycombinator.com/item?id=51098769",
    "time": 1798517601,
-   "points": 478,
+   "points": 482,
    "site": "emeraldbook.org",
    "square": "deaths"
   },
@@ -2889,24 +2925,6 @@
    "points": 14,
    "site": "jasonpolak.substack.com",
    "square": "chernobyl"
-  },
-  {
-   "title": "Finite Agent Machines: guarantees for dynamic agent swarms [pdf]",
-   "url": "https://github.com/DeleganceAI/alinery/blob/main/whitepaper/finite-agent-machines.pdf",
-   "comments": "https://news.ycombinator.com/item?id=50355862",
-   "time": 1793729801,
-   "points": 2,
-   "site": "github.com",
-   "square": "collective"
-  },
-  {
-   "title": "I Think AI Just Killed the Plugin Industry",
-   "url": "https://www.youtube.com/watch?v=kVBXHzdCOP0",
-   "comments": "https://news.ycombinator.com/item?id=50355528",
-   "time": 1793728600,
-   "points": 2,
-   "site": "youtube.com",
-   "square": "deaths"
   }
  ]
 }
